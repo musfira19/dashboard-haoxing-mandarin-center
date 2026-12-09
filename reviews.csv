@@ -1,0 +1,304 @@
+review_id,student_id,tanggal,rating,teks_ulasan,label_sentimen,sumber_label,label_data
+RV0001,S0042,2026-07-09,5,Kelas Paket Basic sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0002,S0046,2026-07-09,5,Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0003,S0061,2026-07-09,4,Laoshi sabar dan jelas menjelaskan. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0004,S0063,2026-07-09,4,Admin responsif dan ramah. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0005,S0064,2026-07-09,4,Latihan percakapan sangat membantu. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0006,S0081,2026-07-09,4,Saya akan lanjut ke level berikutnya. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0007,S0098,2026-07-09,5,Laoshi sabar dan jelas menjelaskan. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0008,S0105,2026-07-09,5,Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0009,S0106,2026-07-09,2,Informasi pembayaran membingungkan. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0010,S0123,2026-07-09,4,Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0011,S0126,2026-07-09,4,Laoshi sabar dan jelas menjelaskan. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0012,S0140,2026-07-09,4,Kelas Paket Basic sangat membantu. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0013,S0013,2026-07-10,5,Admin responsif dan ramah. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0014,S0015,2026-07-10,4,Jadwal sesuai dan tertib. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0015,S0045,2026-07-10,5,Latihan percakapan sangat membantu. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0016,S0056,2026-07-10,5,Kelas Shuo 1 sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0017,S0057,2026-07-10,4,Materi mudah dipahami. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0018,S0085,2026-07-10,4,Saya akan lanjut ke level berikutnya. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0019,S0088,2026-07-10,4,Materi mudah dipahami. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0020,S0108,2026-07-10,4,Admin responsif dan ramah. Kelas Paket Basic sangat membantu.,positif,sintetis_templat,DUMMY
+RV0021,S0149,2026-07-10,5,Kelas HSK 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0022,S0012,2026-07-11,4,Jadwal sesuai dan tertib. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0023,S0087,2026-07-11,5,Laoshi sabar dan jelas menjelaskan. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0024,S0089,2026-07-11,2,Kelas Shuo 2 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0025,S0110,2026-07-11,5,Materi mudah dipahami. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0026,S0116,2026-07-11,4,Asrama nyaman dan dekat kelas. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0027,S0011,2026-07-12,5,Asrama nyaman dan dekat kelas. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0028,S0053,2026-07-12,5,Kelas HSK 1 sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0029,S0055,2026-07-12,5,Saya akan lanjut ke level berikutnya. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0030,S0129,2026-07-12,5,Latihan percakapan sangat membantu. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0031,S0143,2026-07-12,5,Saya akan lanjut ke level berikutnya. Kelas Grammar 3 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0032,S0145,2026-07-12,5,Saya akan lanjut ke level berikutnya. Kelas Shuo 4 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0033,S0038,2026-07-13,4,Admin responsif dan ramah. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0034,S0091,2026-07-13,2,Kelas HSK 1 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0035,S0133,2026-07-13,2,Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0036,S0030,2026-07-14,5,Materi mudah dipahami. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0037,S0072,2026-07-14,1,Koneksi kelas online sering putus. Kelas HSK 4A terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0038,S0084,2026-07-14,2,Balasan admin lambat. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0039,S0142,2026-08-06,4,Asrama nyaman dan dekat kelas. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0040,S0158,2026-08-06,1,Level kelas kurang sesuai dengan kemampuan. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0041,S0242,2026-08-06,4,Materi mudah dipahami. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0042,S0247,2026-08-06,5,Admin responsif dan ramah. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0043,S0260,2026-08-06,2,Harga terasa mahal. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0044,S0278,2026-08-06,2,Jadwal sempat bentrok dan harus diatur ulang. Jam malam asrama terlalu ketat.,negatif,sintetis_templat,DUMMY
+RV0045,S0287,2026-08-06,4,Jadwal sesuai dan tertib. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0046,S0018,2026-08-07,5,Laoshi sabar dan jelas menjelaskan. Kelas Shuo 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0047,S0049,2026-08-07,5,Admin responsif dan ramah. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0048,S0206,2026-08-07,4,Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0049,S0210,2026-08-07,4,Laoshi sabar dan jelas menjelaskan. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0050,S0217,2026-08-07,2,Koneksi kelas online sering putus. Jam malam asrama terlalu ketat.,negatif,sintetis_templat,DUMMY
+RV0051,S0235,2026-08-07,4,Jadwal sesuai dan tertib. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0052,S0236,2026-08-07,5,Asrama nyaman dan dekat kelas. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0053,S0249,2026-08-07,5,Jadwal sesuai dan tertib. Kelas Shuo 2 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0054,S0256,2026-08-07,4,Kelas Shuo 1 sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0055,S0274,2026-08-07,4,Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0056,S0286,2026-08-07,5,Laoshi sabar dan jelas menjelaskan. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0057,S0296,2026-08-07,5,Kelas Shuo 1 sangat membantu. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0058,S0300,2026-08-07,1,Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0059,S0050,2026-08-08,5,Laoshi sabar dan jelas menjelaskan. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0060,S0117,2026-08-08,2,Informasi pembayaran membingungkan. Kelas Shuo 2 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0061,S0153,2026-08-08,4,Jadwal sesuai dan tertib. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0062,S0155,2026-08-08,4,Admin responsif dan ramah. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0063,S0176,2026-08-08,5,Kelas Shuo 2 sangat membantu. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0064,S0180,2026-08-08,4,Materi mudah dipahami. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0065,S0265,2026-08-08,5,Latihan percakapan sangat membantu. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0066,S0280,2026-08-08,4,Materi mudah dipahami. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0067,S0293,2026-08-08,4,Asrama nyaman dan dekat kelas. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0068,S0038,2026-08-09,4,Kelas Shuo 1 sangat membantu. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0069,S0096,2026-08-09,5,Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0070,S0143,2026-08-09,2,Jam malam asrama terlalu ketat. Level kelas kurang sesuai dengan kemampuan.,negatif,sintetis_templat,DUMMY
+RV0071,S0174,2026-08-09,2,Balasan admin lambat. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0072,S0288,2026-08-09,4,Saya akan lanjut ke level berikutnya. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0073,S0313,2026-08-09,1,Kelas Grammar 2 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0074,S0315,2026-08-09,5,Admin responsif dan ramah. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0075,S0133,2026-08-10,4,Materi mudah dipahami. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0076,S0161,2026-08-10,5,Asrama nyaman dan dekat kelas. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0077,S0170,2026-08-10,5,Asrama nyaman dan dekat kelas. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0078,S0182,2026-08-10,4,Kelas Shuo 1 sangat membantu. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0079,S0183,2026-08-10,5,Asrama nyaman dan dekat kelas. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0080,S0197,2026-08-10,2,Jadwal sempat bentrok dan harus diatur ulang. Kelas Paket HSK 4 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0081,S0200,2026-08-10,4,Kelas Shuo 4 sangat membantu. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0082,S0205,2026-08-10,5,Latihan percakapan sangat membantu. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0083,S0216,2026-08-10,4,Jadwal sesuai dan tertib. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0084,S0245,2026-08-10,5,Asrama nyaman dan dekat kelas. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0085,S0268,2026-08-10,4,Latihan percakapan sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0086,S0276,2026-08-10,5,Jadwal sesuai dan tertib. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0087,S0305,2026-08-10,4,Admin responsif dan ramah. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0088,S0306,2026-08-10,5,Saya akan lanjut ke level berikutnya. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0089,S0102,2026-08-11,5,Saya akan lanjut ke level berikutnya. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0090,S0123,2026-08-11,5,Laoshi sabar dan jelas menjelaskan. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0091,S0186,2026-08-11,4,Kelas HSK 4B sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0092,S0209,2026-08-11,4,Jadwal sesuai dan tertib. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0093,S0231,2026-08-11,5,Latihan percakapan sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0094,S0244,2026-08-11,5,Latihan percakapan sangat membantu. Kelas Shuo Basic sangat membantu.,positif,sintetis_templat,DUMMY
+RV0095,S0312,2026-08-11,4,Kelas HSK 3 sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0096,S0214,2026-09-04,4,Materi mudah dipahami. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0097,S0333,2026-09-04,4,Jadwal sesuai dan tertib. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0098,S0359,2026-09-04,5,Kelas HSK 2 sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0099,S0373,2026-09-04,4,Jadwal sesuai dan tertib. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0100,S0424,2026-09-04,5,Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0101,S0429,2026-09-04,4,Asrama nyaman dan dekat kelas. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0102,S0503,2026-09-04,1,Koneksi kelas online sering putus. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0103,S0038,2026-09-05,2,Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0104,S0177,2026-09-05,4,Laoshi sabar dan jelas menjelaskan. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0105,S0260,2026-09-05,5,Materi mudah dipahami. Kelas HSK 4A sangat membantu.,positif,sintetis_templat,DUMMY
+RV0106,S0319,2026-09-05,5,Laoshi sabar dan jelas menjelaskan. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0107,S0350,2026-09-05,5,Asrama nyaman dan dekat kelas. Kelas HSK 4A sangat membantu.,positif,sintetis_templat,DUMMY
+RV0108,S0386,2026-09-05,5,Materi mudah dipahami. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0109,S0425,2026-09-05,5,Kelas Paket HSK 1 sangat membantu. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0110,S0427,2026-09-05,5,Materi mudah dipahami. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0111,S0431,2026-09-05,5,Laoshi sabar dan jelas menjelaskan. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0112,S0441,2026-09-05,4,Asrama nyaman dan dekat kelas. Kelas Paket HSK 3 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0113,S0451,2026-09-05,5,Asrama nyaman dan dekat kelas. Kelas Paket HSK 2 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0114,S0498,2026-09-05,4,Saya akan lanjut ke level berikutnya. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0115,S0510,2026-09-05,2,Koneksi kelas online sering putus. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0116,S0513,2026-09-05,2,Level kelas kurang sesuai dengan kemampuan. Kelas Shuo 2 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0117,S0166,2026-09-06,4,Laoshi sabar dan jelas menjelaskan. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0118,S0306,2026-09-06,5,Latihan percakapan sangat membantu. Kelas Shuo 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0119,S0338,2026-09-06,5,Jadwal sesuai dan tertib. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0120,S0344,2026-09-06,5,Asrama nyaman dan dekat kelas. Kelas Shuo 2 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0121,S0348,2026-09-06,4,Saya akan lanjut ke level berikutnya. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0122,S0381,2026-09-06,2,Informasi pembayaran membingungkan.,negatif,sintetis_templat,DUMMY
+RV0123,S0394,2026-09-06,5,Jadwal sesuai dan tertib. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0124,S0395,2026-09-06,4,Saya akan lanjut ke level berikutnya. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0125,S0410,2026-09-06,2,Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0126,S0508,2026-09-06,5,Jadwal sesuai dan tertib. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0127,S0052,2026-09-07,1,Koneksi kelas online sering putus. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0128,S0223,2026-09-07,4,Jadwal sesuai dan tertib. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0129,S0267,2026-09-07,5,Materi mudah dipahami. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0130,S0320,2026-09-07,5,Jadwal sesuai dan tertib. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0131,S0323,2026-09-07,4,Admin responsif dan ramah. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0132,S0343,2026-09-07,5,Kelas HSK 1 sangat membantu. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0133,S0357,2026-09-07,5,Kelas Shuo 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0134,S0369,2026-09-07,5,Saya akan lanjut ke level berikutnya. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0135,S0371,2026-09-07,5,Jadwal sesuai dan tertib. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0136,S0374,2026-09-07,2,Harga terasa mahal. Kelas Paket HSK 1 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0137,S0445,2026-09-07,5,Kelas Shuo 1 sangat membantu. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0138,S0482,2026-09-07,4,Admin responsif dan ramah. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0139,S0493,2026-09-07,5,Latihan percakapan sangat membantu. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0140,S0504,2026-09-07,4,Admin responsif dan ramah. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0141,S0047,2026-09-08,5,Asrama nyaman dan dekat kelas. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0142,S0188,2026-09-08,5,Jadwal sesuai dan tertib. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0143,S0196,2026-09-08,1,Harga terasa mahal. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0144,S0228,2026-09-08,4,Asrama nyaman dan dekat kelas. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0145,S0252,2026-09-08,5,Latihan percakapan sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0146,S0313,2026-09-08,5,Kelas Grammar 3 sangat membantu. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0147,S0330,2026-09-08,1,Kelas HSK 1 terlalu cepat. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0148,S0360,2026-09-08,5,Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0149,S0403,2026-09-08,5,Latihan percakapan sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0150,S0406,2026-09-08,1,Koneksi kelas online sering putus. Jam malam asrama terlalu ketat.,negatif,sintetis_templat,DUMMY
+RV0151,S0422,2026-09-08,5,Kelas Paket Basic sangat membantu. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0152,S0463,2026-09-08,5,Kelas Shuo 2 sangat membantu. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0153,S0053,2026-09-09,5,Laoshi sabar dan jelas menjelaskan. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0154,S0133,2026-09-09,5,Latihan percakapan sangat membantu. Kelas Paket HSK 3 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0155,S0226,2026-09-09,5,Saya akan lanjut ke level berikutnya. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0156,S0264,2026-09-09,5,Laoshi sabar dan jelas menjelaskan. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0157,S0324,2026-09-09,4,Laoshi sabar dan jelas menjelaskan. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0158,S0326,2026-09-09,5,Asrama nyaman dan dekat kelas. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0159,S0339,2026-09-09,4,Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0160,S0341,2026-09-09,5,Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0161,S0346,2026-09-09,1,Kelas Shuo 3 terlalu cepat. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0162,S0380,2026-09-09,4,Materi mudah dipahami. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0163,S0412,2026-09-09,2,Jadwal sempat bentrok dan harus diatur ulang. Kelas HSK 4B terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0164,S0414,2026-09-09,5,Admin responsif dan ramah. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0165,S0433,2026-09-09,2,Harga terasa mahal. Jam malam asrama terlalu ketat.,negatif,sintetis_templat,DUMMY
+RV0166,S0440,2026-09-09,1,Level kelas kurang sesuai dengan kemampuan. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0167,S0449,2026-09-09,5,Asrama nyaman dan dekat kelas. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0168,S0465,2026-09-09,1,Harga terasa mahal. Jam malam asrama terlalu ketat.,negatif,sintetis_templat,DUMMY
+RV0169,S0481,2026-09-09,4,Kelas HSK 2 sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0170,S0196,2026-10-09,5,Latihan percakapan sangat membantu. Kelas HSK 3 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0171,S0223,2026-10-09,5,Kelas Shuo 5 sangat membantu. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0172,S0243,2026-10-09,1,Koneksi kelas online sering putus. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0173,S0324,2026-10-09,5,Jadwal sesuai dan tertib. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0174,S0413,2026-10-09,4,Latihan percakapan sangat membantu. Kelas Shuo 3 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0175,S0427,2026-10-09,4,Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0176,S0442,2026-10-09,4,Jadwal sesuai dan tertib. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0177,S0558,2026-10-09,5,Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0178,S0574,2026-10-09,5,Latihan percakapan sangat membantu. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0179,S0625,2026-10-09,5,Latihan percakapan sangat membantu. Kelas Shuo 2 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0180,S0634,2026-10-09,5,Kelas Shuo 4 sangat membantu. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0181,S0637,2026-10-09,5,Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0182,S0398,2026-10-10,5,Saya akan lanjut ke level berikutnya. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0183,S0405,2026-10-10,1,Koneksi kelas online sering putus. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0184,S0414,2026-10-10,4,Asrama nyaman dan dekat kelas. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0185,S0556,2026-10-10,5,Asrama nyaman dan dekat kelas. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0186,S0632,2026-10-10,5,Asrama nyaman dan dekat kelas. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0187,S0651,2026-10-10,4,Jadwal sesuai dan tertib. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0188,S0663,2026-10-10,4,Saya akan lanjut ke level berikutnya. Kelas Shuo 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0189,S0168,2026-10-11,1,Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0190,S0169,2026-10-11,5,Asrama nyaman dan dekat kelas. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0191,S0516,2026-10-11,4,Materi mudah dipahami. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0192,S0518,2026-10-11,4,Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0193,S0529,2026-10-11,4,Kelas Shuo 1 sangat membantu. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0194,S0535,2026-10-11,5,Kelas Shuo Basic sangat membantu. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0195,S0554,2026-10-11,4,Saya akan lanjut ke level berikutnya. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0196,S0605,2026-10-11,2,Informasi pembayaran membingungkan.,negatif,sintetis_templat,DUMMY
+RV0197,S0682,2026-10-11,4,Materi mudah dipahami. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0198,S0293,2026-10-12,5,Laoshi sabar dan jelas menjelaskan. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0199,S0455,2026-10-12,4,Saya akan lanjut ke level berikutnya. Kelas Shuo 4 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0200,S0542,2026-10-12,5,Asrama nyaman dan dekat kelas. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0201,S0559,2026-10-12,5,Kelas Shuo 3 sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0202,S0582,2026-10-12,2,Balasan admin lambat. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0203,S0620,2026-10-12,5,Kelas HSK 2 sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0204,S0621,2026-10-12,1,Kelas Shuo 5 terlalu cepat. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0205,S0639,2026-10-12,5,Kelas HSK 4A sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0206,S0683,2026-10-12,4,Admin responsif dan ramah. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0207,S0360,2026-10-13,1,Kelas HSK 1 terlalu cepat. Level kelas kurang sesuai dengan kemampuan.,negatif,sintetis_templat,DUMMY
+RV0208,S0473,2026-10-13,5,Asrama nyaman dan dekat kelas. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0209,S0517,2026-10-13,2,Kelas Shuo 1 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0210,S0524,2026-10-13,5,Jadwal sesuai dan tertib. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0211,S0548,2026-10-13,1,Harga terasa mahal. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0212,S0549,2026-10-13,4,Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0213,S0577,2026-10-13,4,Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0214,S0593,2026-10-13,5,Materi mudah dipahami. Kelas Shuo 2 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0215,S0595,2026-10-13,5,Jadwal sesuai dan tertib. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0216,S0654,2026-10-13,2,Koneksi kelas online sering putus. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0217,S0657,2026-10-13,2,Kelas Shuo 1 terlalu cepat. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0218,S0674,2026-10-13,5,Materi mudah dipahami. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0219,S0684,2026-10-13,4,Asrama nyaman dan dekat kelas. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0220,S0685,2026-10-13,5,Admin responsif dan ramah. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0221,S0102,2026-10-14,5,Asrama nyaman dan dekat kelas. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0222,S0114,2026-10-14,4,Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0223,S0151,2026-10-14,4,Materi mudah dipahami. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0224,S0428,2026-10-14,2,Level kelas kurang sesuai dengan kemampuan.,negatif,sintetis_templat,DUMMY
+RV0225,S0431,2026-10-14,2,Koneksi kelas online sering putus. Informasi pembayaran membingungkan.,negatif,sintetis_templat,DUMMY
+RV0226,S0441,2026-10-14,5,Jadwal sesuai dan tertib. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0227,S0448,2026-10-14,1,Harga terasa mahal. Kelas HSK 2 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0228,S0533,2026-10-14,4,Latihan percakapan sangat membantu. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0229,S0550,2026-10-14,5,Asrama nyaman dan dekat kelas. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0230,S0579,2026-10-14,4,Jadwal sesuai dan tertib. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0231,S0594,2026-10-14,4,Laoshi sabar dan jelas menjelaskan. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0232,S0640,2026-10-14,5,Saya akan lanjut ke level berikutnya. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0233,S0664,2026-10-14,4,Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0234,S0671,2026-10-14,4,Admin responsif dan ramah. Kelas HSK 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0235,S0607,2026-11-09,1,Kelas Paket HSK 4 terlalu cepat. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0236,S0638,2026-11-09,5,Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0237,S0675,2026-11-09,5,Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0238,S0700,2026-11-09,2,Informasi pembayaran membingungkan. Kelas HSK 3 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0239,S0712,2026-11-09,4,Jadwal sesuai dan tertib. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0240,S0718,2026-11-09,1,Level kelas kurang sesuai dengan kemampuan. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0241,S0729,2026-11-09,5,Laoshi sabar dan jelas menjelaskan. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0242,S0747,2026-11-09,5,Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0243,S0755,2026-11-09,2,Balasan admin lambat. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0244,S0756,2026-11-09,4,Latihan percakapan sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0245,S0780,2026-11-09,5,Latihan percakapan sangat membantu. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0246,S0827,2026-11-09,4,Asrama nyaman dan dekat kelas. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0247,S0091,2026-11-10,4,Laoshi sabar dan jelas menjelaskan. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0248,S0471,2026-11-10,1,Balasan admin lambat. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0249,S0528,2026-11-10,4,Admin responsif dan ramah. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0250,S0548,2026-11-10,2,Jam malam asrama terlalu ketat. Informasi pembayaran membingungkan.,negatif,sintetis_templat,DUMMY
+RV0251,S0553,2026-11-10,1,Jam malam asrama terlalu ketat. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0252,S0624,2026-11-10,4,Materi mudah dipahami. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0253,S0684,2026-11-10,5,Latihan percakapan sangat membantu. Kelas HSK 3 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0254,S0688,2026-11-10,4,Latihan percakapan sangat membantu. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0255,S0727,2026-11-10,5,Latihan percakapan sangat membantu. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0256,S0741,2026-11-10,5,Saya akan lanjut ke level berikutnya. Kelas Shuo 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0257,S0752,2026-11-10,4,Asrama nyaman dan dekat kelas. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0258,S0758,2026-11-10,5,Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0259,S0761,2026-11-10,2,Level kelas kurang sesuai dengan kemampuan. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0260,S0781,2026-11-10,5,Kelas HSK 2 sangat membantu. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0261,S0787,2026-11-10,2,Kelas HSK 4B terlalu cepat. Balasan admin lambat.,negatif,sintetis_templat,DUMMY
+RV0262,S0812,2026-11-10,2,Harga terasa mahal. Kelas Shuo 2 terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0263,S0431,2026-11-11,2,Balasan admin lambat. Jam malam asrama terlalu ketat.,negatif,sintetis_templat,DUMMY
+RV0264,S0525,2026-11-11,4,Jadwal sesuai dan tertib. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0265,S0674,2026-11-11,4,Admin responsif dan ramah. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0266,S0784,2026-11-11,1,Level kelas kurang sesuai dengan kemampuan.,negatif,sintetis_templat,DUMMY
+RV0267,S0794,2026-11-11,5,Laoshi sabar dan jelas menjelaskan. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0268,S0800,2026-11-11,4,Admin responsif dan ramah. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0269,S0820,2026-11-11,5,Materi mudah dipahami. Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0270,S0155,2026-11-12,4,Materi mudah dipahami. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0271,S0587,2026-11-12,1,Kelas Shuo 3 terlalu cepat. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0272,S0641,2026-11-12,1,Balasan admin lambat. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0273,S0696,2026-11-12,4,Materi mudah dipahami. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0274,S0709,2026-11-12,4,Kelas Shuo 1 sangat membantu. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0275,S0714,2026-11-12,5,Latihan percakapan sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0276,S0721,2026-11-12,5,Saya akan lanjut ke level berikutnya. Kelas Shuo 1 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0277,S0723,2026-11-12,5,Laoshi sabar dan jelas menjelaskan. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0278,S0735,2026-11-12,4,Saya akan lanjut ke level berikutnya. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0279,S0749,2026-11-12,4,Saya akan lanjut ke level berikutnya. Kelas Shuo Basic sangat membantu.,positif,sintetis_templat,DUMMY
+RV0280,S0750,2026-11-12,2,Jadwal sempat bentrok dan harus diatur ulang. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0281,S0774,2026-11-12,1,Harga terasa mahal. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY
+RV0282,S0778,2026-11-12,2,Harga terasa mahal. Kelas Paket Basic terlalu cepat.,negatif,sintetis_templat,DUMMY
+RV0283,S0799,2026-11-12,5,Asrama nyaman dan dekat kelas. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0284,S0247,2026-11-13,5,Materi mudah dipahami. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0285,S0406,2026-11-13,1,Koneksi kelas online sering putus. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0286,S0428,2026-11-13,5,Asrama nyaman dan dekat kelas. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0287,S0533,2026-11-13,1,Level kelas kurang sesuai dengan kemampuan.,negatif,sintetis_templat,DUMMY
+RV0288,S0635,2026-11-13,4,Materi mudah dipahami. Kelas Shuo 3 sangat membantu.,positif,sintetis_templat,DUMMY
+RV0289,S0683,2026-11-13,5,Kelas HSK 4B sangat membantu. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0290,S0706,2026-11-13,2,Kelas Paket Basic terlalu cepat. Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0291,S0717,2026-11-13,4,Admin responsif dan ramah. Laoshi sabar dan jelas menjelaskan.,positif,sintetis_templat,DUMMY
+RV0292,S0743,2026-11-13,5,Kelas Shuo 1 sangat membantu. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0293,S0751,2026-11-13,2,Koneksi kelas online sering putus. Harga terasa mahal.,negatif,sintetis_templat,DUMMY
+RV0294,S0808,2026-11-13,5,Jadwal sesuai dan tertib. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0295,S0486,2026-11-14,5,Laoshi sabar dan jelas menjelaskan. Admin responsif dan ramah.,positif,sintetis_templat,DUMMY
+RV0296,S0724,2026-11-14,5,Jadwal sesuai dan tertib. Asrama nyaman dan dekat kelas.,positif,sintetis_templat,DUMMY
+RV0297,S0757,2026-11-14,5,Materi mudah dipahami. Latihan percakapan sangat membantu.,positif,sintetis_templat,DUMMY
+RV0298,S0765,2026-11-14,1,Koneksi kelas online sering putus.,negatif,sintetis_templat,DUMMY
+RV0299,S0769,2026-11-14,5,Jadwal sesuai dan tertib.,positif,sintetis_templat,DUMMY
+RV0300,S0776,2026-11-14,2,Jadwal sempat bentrok dan harus diatur ulang. Jam malam asrama terlalu ketat.,negatif,sintetis_templat,DUMMY
+RV0301,S0806,2026-11-14,5,Asrama nyaman dan dekat kelas. Saya akan lanjut ke level berikutnya.,positif,sintetis_templat,DUMMY
+RV0302,S0816,2026-11-14,5,Latihan percakapan sangat membantu. Materi mudah dipahami.,positif,sintetis_templat,DUMMY
+RV0303,S0817,2026-11-14,1,Level kelas kurang sesuai dengan kemampuan. Jadwal sempat bentrok dan harus diatur ulang.,negatif,sintetis_templat,DUMMY

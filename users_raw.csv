@@ -1,0 +1,4 @@
+user_id,email,nama,role,is_aktif,label_data
+U01,admin1@haoxing.example,Admin Satu,admin,True,DUMMY
+U02,admin2@haoxing.example,Admin Dua,admin,True,DUMMY
+U03,owner@haoxing.example,Pemilik Haoxing,owner,True,DUMMY

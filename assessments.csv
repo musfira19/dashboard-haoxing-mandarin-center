@@ -1,0 +1,823 @@
+assessment_id,student_id,registration_id,jenis_penilaian,level_diminta,penilai_id,tanggal,skor_pelafalan,skor_kelancaran,skor_tata_bahasa,skor_kosakata,skor_nada,skor_komunikasi,skor_total,level_saran_model,level_final_laoshi,catatan_laoshi,flag_data,label_data
+A0001,S0006,G0006,pretest_wawancara,Shuo 4,T04,2026-05-21,84.5,76.0,72.5,86.5,83.5,77.5,80.0,,Shuo 4,,,DUMMY
+A0002,S0007,G0007,pretest_wawancara,Shuo 3,T05,2026-05-22,82.0,82.5,65.5,61.0,84.0,85.0,75.1,,Shuo 3,,,DUMMY
+A0003,S0013,G0013,pretest_wawancara,Shuo 4,T05,2026-05-28,61.0,58.0,52.5,56.0,56.5,56.0,56.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0004,S0034,G0034,pretest_wawancara,Shuo 3,T04,2026-05-30,62.5,67.5,55.5,62.5,61.0,54.0,61.1,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0005,S0046,G0046,pretest_wawancara,Shuo 4,T04,2026-06-01,,61.5,44.5,51.0,47.5,48.5,,,Shuo 2,Diturunkan: belum cukup lancar,skor_hilang,DUMMY
+A0006,S0049,G0049,pretest_wawancara,Shuo 5,T04,2026-06-03,96.5,89.5,90.0,100.0,94.5,100.0,94.6,,Shuo 5,,,DUMMY
+A0007,S0057,G0057,pretest_wawancara,Shuo 4,T04,2026-06-05,88.5,98.0,100.0,95.0,85.5,85.0,93.4,,Shuo 4,,,DUMMY
+A0008,S0048,G0048,pretest_wawancara,Shuo 5,T05,2026-06-06,74.5,74.0,76.0,84.0,73.5,83.0,77.4,,Shuo 5,,,DUMMY
+A0009,S0064,G0064,pretest_wawancara,Shuo 3,T04,2026-06-07,68.0,71.0,63.0,65.5,60.5,72.0,66.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0010,S0073,G0073,pretest_wawancara,Shuo 4,T01,2026-06-07,88.5,87.5,83.5,92.0,83.0,93.5,88.0,,Shuo 4,,,DUMMY
+A0011,S0067,G0067,pretest_wawancara,Shuo 5,T05,2026-06-08,70.0,84.5,71.5,90.5,75.0,78.0,78.6,,Shuo 5,,,DUMMY
+A0012,S0086,G0086,pretest_wawancara,Shuo 4,T04,2026-06-08,93.5,100.0,81.5,84.0,81.5,87.0,88.6,,Shuo 4,,,DUMMY
+A0013,S0080,G0080,pretest_wawancara,Shuo 4,T05,2026-06-11,83.0,81.5,84.5,93.0,87.0,84.5,85.6,,Shuo 4,,,DUMMY
+A0014,S0098,G0098,pretest_wawancara,Shuo 3,T05,2026-06-11,77.0,89.5,98.5,76.5,79.0,86.5,84.9,,Shuo 3,,,DUMMY
+A0015,S0110,G0110,pretest_wawancara,Shuo 4,T04,2026-06-11,52.5,46.0,50.0,47.5,53.0,41.0,48.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0016,S0124,G0124,pretest_wawancara,Shuo 3,T04,2026-06-11,66.0,55.0,66.5,51.0,63.0,62.0,60.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0017,S0101,G0101,pretest_wawancara,Shuo 3,T04,2026-06-12,67.0,68.0,67.5,76.5,81.5,67.5,70.7,,Shuo 3,,,DUMMY
+A0018,S0107,G0107,pretest_wawancara,Shuo 3,T01,2026-06-12,61.5,61.5,75.0,68.0,64.0,69.0,66.5,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0019,S0113,G0113,pretest_wawancara,Shuo 3,T04,2026-06-12,57.5,60.0,51.5,63.5,63.0,61.0,58.9,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0020,S0099,G0099,pretest_wawancara,Shuo 3,T04,2026-06-13,71.0,57.0,73.0,65.5,78.5,65.0,67.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0021,S0118,G0118,pretest_wawancara,Shuo 3,T05,2026-06-13,59.5,58.5,74.0,67.5,65.0,69.5,65.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0022,S0126,G0126,pretest_wawancara,Shuo 3,T05,2026-06-13,74.0,62.5,70.0,58.5,63.5,58.0,65.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0023,S0134,G0134,pretest_wawancara,Shuo 4,T01,2026-06-14,90.0,75.5,84.5,87.0,86.0,92.0,85.2,,Shuo 4,,,DUMMY
+A0024,S0138,G0138,pretest_wawancara,Shuo 3,T05,2026-06-15,45.0,37.0,39.0,47.5,48.5,40.0,42.6,,Shuo 1,Diturunkan: belum cukup lancar,,DUMMY
+A0025,S0145,G0145,pretest_wawancara,Shuo 4,T01,2026-06-15,66.5,70.5,70.5,77.0,75.0,59.5,70.4,,Shuo 4,,,DUMMY
+A0026,S0153,G0153,pretest_wawancara,Shuo 3,T04,2026-06-15,43.5,45.5,50.5,42.5,46.5,38.0,44.8,,Shuo 1,Diturunkan: belum cukup lancar,,DUMMY
+A0027,S0161,G0162,pretest_wawancara,Shuo 3,T04,2026-06-17,86.5,63.5,63.0,64.0,81.5,77.5,71.3,,Shuo 3,,,DUMMY
+A0028,S0158,G0159,pretest_wawancara,Shuo 4,T01,2026-06-20,56.0,70.0,62.0,51.5,78.0,61.5,61.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0029,S0162,G0163,pretest_wawancara,Shuo 4,T01,2026-06-21,78.5,86.0,82.0,60.0,63.5,68.0,74.4,,Shuo 4,,,DUMMY
+A0030,S0175,G0179,pretest_wawancara,Shuo 3,T04,2026-06-25,67.5,77.5,69.0,72.0,76.5,70.0,71.8,,Shuo 3,,,DUMMY
+A0031,S0176,G0180,pretest_wawancara,Shuo 3,T04,2026-06-27,50.0,55.0,59.5,58.0,50.0,49.5,54.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0032,S0173,G0177,pretest_wawancara,Shuo 3,T04,2026-06-28,79.5,78.0,74.5,86.5,77.0,78.0,79.2,,Shuo 3,,,DUMMY
+A0033,S0178,G0182,pretest_wawancara,Shuo 4,T01,2026-06-28,55.0,56.5,55.5,52.0,56.0,61.0,55.5,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0034,S0192,G0206,pretest_wawancara,Shuo 4,T04,2026-06-28,59.5,65.5,56.5,63.5,79.0,73.5,64.2,,Shuo 3,Diturunkan: belum cukup lancar,,DUMMY
+A0035,S0200,G0214,pretest_wawancara,Shuo 4,T04,2026-06-29,88.0,91.0,84.5,92.5,86.5,80.0,87.9,,Shuo 4,,,DUMMY
+A0036,S0203,G0218,pretest_wawancara,Shuo 3,T04,2026-06-29,68.5,73.5,77.0,90.5,73.5,71.5,76.4,,Shuo 3,,,DUMMY
+A0037,S0204,G0219,pretest_wawancara,Shuo 3,T05,2026-06-29,65.5,57.5,65.5,68.5,67.0,69.0,65.0,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0038,S0197,G0211,pretest_wawancara,Shuo 4,T01,2026-07-01,81.0,76.5,62.0,74.0,62.0,60.5,71.0,,Shuo 4,,,DUMMY
+A0039,S0225,G0248,pretest_wawancara,Shuo 3,T04,2026-07-02,95.5,71.0,84.0,74.5,88.0,83.5,82.2,,Shuo 3,,,DUMMY
+A0040,S0207,G0222,pretest_wawancara,Shuo 4,T05,2026-07-03,99.5,98.0,98.5,100.0,93.0,95.0,98.0,,Shuo 4,,,DUMMY
+A0041,S0242,G0274,pretest_wawancara,Shuo 5,T04,2026-07-05,79.5,72.0,77.0,68.5,59.0,73.5,72.6,,Shuo 5,,,DUMMY
+A0042,S0223,G0246,pretest_wawancara,Shuo 3,T04,2026-07-06,77.5,67.5,61.5,84.5,66.5,67.0,71.6,,Shuo 3,,,DUMMY
+A0043,S0241,G0273,pretest_wawancara,Shuo 4,T01,2026-07-07,62.5,78.5,59.5,70.0,64.5,79.0,68.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0044,S0248,G0280,pretest_wawancara,Shuo 3,T05,2026-07-07,97.0,90.0,98.5,100.0,100.0,98.0,96.9,,Shuo 3,,,DUMMY
+A0045,S0273,G0314,pretest_wawancara,Shuo 3,T04,2026-07-07,38.5,51.5,41.5,56.5,42.5,44.5,46.3,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0046,S0001,G0001,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,63.5,78.0,66.5,55.0,59.5,49.5,63.5,,Shuo 3,,,DUMMY
+A0047,S0007,G0007,nilai_akhir_kelas,Shuo 3,T05,2026-07-09,63.0,71.5,67.5,75.5,76.0,75.0,70.6,,Shuo 4,,,DUMMY
+A0048,S0012,G0012,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,52.0,66.0,51.0,68.5,64.0,80.0,61.9,,Shuo 2,,,DUMMY
+A0049,S0013,G0013,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,63.5,59.0,51.5,54.5,46.0,49.0,55.2,,Shuo 2,,,DUMMY
+A0050,S0014,G0014,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,53.0,48.0,60.0,53.5,73.5,45.0,54.8,,Shuo 2,,,DUMMY
+A0051,S0017,G0017,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,57.0,63.5,60.0,73.0,66.0,53.5,62.6,,Shuo 2,,,DUMMY
+A0052,S0018,G0018,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,57.0,48.0,51.0,52.0,49.0,49.0,51.4,,Shuo 1,,,DUMMY
+A0053,S0019,G0019,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,76.0,64.5,75.5,66.0,84.5,79.5,72.8,,Shuo 2,,,DUMMY
+A0054,S0020,G0020,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,49.0,49.0,50.5,47.5,48.0,51.0,49.1,,Shuo 1,,,DUMMY
+A0055,S0021,G0021,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,71.0,72.5,69.5,64.5,51.5,71.5,67.8,,Shuo 3,,,DUMMY
+A0056,S0022,G0022,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,67.5,64.0,76.0,59.5,61.5,66.0,66.1,,Shuo 2,,,DUMMY
+A0057,S0023,G0023,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,74.5,66.5,70.0,78.5,74.0,61.5,71.5,,Shuo 2,,,DUMMY
+A0058,S0025,G0025,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,46.5,37.0,46.0,33.5,48.5,51.5,42.6,,Shuo 1,,,DUMMY
+A0059,S0027,G0027,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,50.5,79.5,50.0,67.0,78.5,69.0,64.2,,Shuo 3,,,DUMMY
+A0060,S0028,G0028,nilai_akhir_kelas,Shuo 2,T04,2026-07-09,72.5,54.0,74.5,63.0,55.0,58.5,64.2,,Shuo 3,,,DUMMY
+A0061,S0029,G0029,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,62.0,53.0,66.5,52.0,58.5,56.0,58.2,,Shuo 1,,,DUMMY
+A0062,S0030,G0030,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,65.0,76.0,55.0,69.5,51.0,66.0,64.8,,Shuo 2,,,DUMMY
+A0063,S0031,G0031,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,60.5,61.5,59.5,64.5,58.5,60.5,61.1,,Shuo 3,,,DUMMY
+A0064,S0034,G0034,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,72.0,65.0,68.5,72.5,64.5,74.5,69.5,,Shuo 3,,,DUMMY
+A0065,S0038,G0038,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,60.5,60.0,49.5,58.5,64.5,63.0,58.4,,Shuo 1,,,DUMMY
+A0066,S0039,G0039,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,49.0,72.5,63.5,49.5,56.5,67.0,59.2,,Shuo 2,,,DUMMY
+A0067,S0040,G0040,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,72.0,76.0,74.5,71.0,65.0,71.0,72.3,,Shuo 3,,,DUMMY
+A0068,S0041,G0041,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,67.5,72.0,68.0,74.5,65.0,63.5,69.2,,Shuo 2,,,DUMMY
+A0069,S0045,G0045,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,80.0,67.0,52.5,58.5,53.0,65.5,63.4,,Shuo 2,,,DUMMY
+A0070,S0046,G0046,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,69.5,65.5,67.5,70.0,72.0,75.5,69.2,,Shuo 3,,,DUMMY
+A0071,S0048,G0048,nilai_akhir_kelas,Shuo 5,T05,2026-07-09,79.5,78.0,98.0,80.5,80.0,87.0,83.9,,Shuo 5,,,DUMMY
+A0072,S0049,G0049,nilai_akhir_kelas,Shuo 5,T05,2026-07-09,96.5,81.0,88.0,93.0,72.0,95.5,88.4,,Shuo 5,,,DUMMY
+A0073,S0052,G0052,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,91.0,79.5,90.5,89.0,100.0,77.0,87.7,,Shuo 2,,,DUMMY
+A0074,S0055,G0055,nilai_akhir_kelas,Shuo 2,T04,2026-07-09,56.0,54.0,50.5,54.5,73.5,60.0,56.4,,Shuo 2,,,DUMMY
+A0075,S0056,G0056,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,77.0,77.0,72.5,74.0,64.5,57.5,72.3,,Shuo 2,,,DUMMY
+A0076,S0057,G0057,nilai_akhir_kelas,Shuo 4,T02,2026-07-09,80.0,91.5,78.5,84.5,85.0,97.0,85.1,,Shuo 5,,,DUMMY
+A0077,S0058,G0058,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,54.0,69.5,73.0,64.5,51.5,70.0,64.4,,Shuo 3,,,DUMMY
+A0078,S0059,G0059,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,54.5,49.0,62.5,58.0,44.0,56.5,54.8,,Shuo 1,,,DUMMY
+A0079,S0063,G0063,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,66.5,57.0,60.0,63.5,70.0,58.5,62.3,,Shuo 2,,,DUMMY
+A0080,S0064,G0064,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,79.5,69.5,76.0,61.5,77.0,81.0,73.1,,Shuo 2,,,DUMMY
+A0081,S0067,G0067,nilai_akhir_kelas,Shuo 5,T02,2026-07-09,89.5,79.0,83.5,78.5,73.5,77.5,81.2,,Shuo 5,,,DUMMY
+A0082,S0073,G0073,nilai_akhir_kelas,Shuo 4,T04,2026-07-09,84.0,83.0,98.5,99.0,82.5,96.5,90.8,,Shuo 5,,,DUMMY
+A0083,S0075,G0075,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,50.5,56.0,63.0,48.0,45.5,63.0,54.4,,Shuo 1,,,DUMMY
+A0084,S0077,G0077,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,77.0,77.5,67.0,68.0,74.0,65.0,71.8,,Shuo 2,,,DUMMY
+A0085,S0080,G0080,nilai_akhir_kelas,Shuo 4,T01,2026-07-09,86.5,95.0,87.5,71.5,87.0,92.5,86.0,,Shuo 5,,,DUMMY
+A0086,S0081,G0081,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,85.5,82.5,80.0,81.5,73.0,85.0,81.7,,Shuo 3,,,DUMMY
+A0087,S0082,G0082,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,61.0,68.0,69.5,69.5,70.0,76.0,68.2,,Shuo 3,,,DUMMY
+A0088,S0083,G0083,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,43.0,64.5,49.0,52.0,49.5,45.5,51.2,,Shuo 1,,,DUMMY
+A0089,S0084,G0084,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,70.5,68.0,62.5,54.0,66.0,73.0,64.9,,Shuo 2,,,DUMMY
+A0090,S0087,G0087,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,78.5,78.0,72.0,78.0,69.5,72.0,75.4,,Shuo 3,,,DUMMY
+A0091,S0088,G0088,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,59.0,58.0,62.0,58.0,51.5,67.0,59.3,,Shuo 1,,,DUMMY
+A0092,S0089,G0089,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,82.0,95.5,95.0,81.5,92.0,87.5,88.8,,Shuo 3,,,DUMMY
+A0093,S0098,G0098,nilai_akhir_kelas,Shuo 3,T01,2026-07-09,86.0,95.5,87.5,89.5,92.5,76.0,88.6,,Shuo 4,,,DUMMY
+A0094,S0099,G0099,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,62.5,83.5,68.5,87.5,73.5,80.5,75.8,,Shuo 3,,,DUMMY
+A0095,S0100,G0100,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,64.0,53.0,59.0,63.5,73.0,63.5,61.6,,Shuo 2,,,DUMMY
+A0096,S0101,G0101,nilai_akhir_kelas,Shuo 3,T01,2026-07-09,67.5,66.0,55.5,77.0,67.5,74.5,67.4,,Shuo 3,,,DUMMY
+A0097,S0102,G0102,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,81.0,73.0,77.0,78.0,83.0,68.5,77.0,,Shuo 3,,,DUMMY
+A0098,S0104,G0104,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,50.0,56.0,53.5,48.5,53.5,53.0,52.3,,Shuo 1,,,DUMMY
+A0099,S0105,G0105,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,56.0,59.5,44.5,50.5,38.5,41.5,50.1,,Shuo 1,,,DUMMY
+A0100,S0107,G0107,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,87.5,79.5,80.5,85.5,81.0,71.0,81.8,,Shuo 3,,,DUMMY
+A0101,S0110,G0110,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,70.5,66.0,71.5,74.5,68.0,81.0,71.4,,Shuo 3,,,DUMMY
+A0102,S0111,G0111,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,76.5,67.5,74.5,66.0,67.5,65.5,70.2,,Shuo 2,,,DUMMY
+A0103,S0113,G0113,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,59.5,68.0,51.5,59.0,67.5,57.5,60.1,,Shuo 3,,,DUMMY
+A0104,S0115,G0115,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,55.0,54.0,68.5,62.5,60.5,66.5,60.7,,Shuo 2,,,DUMMY
+A0105,S0117,G0117,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,61.0,56.0,63.0,54.5,45.0,61.5,57.6,,Shuo 2,,,DUMMY
+A0106,S0118,G0118,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,57.5,76.5,74.5,71.0,84.5,74.5,71.8,,Shuo 3,,,DUMMY
+A0107,S0121,G0121,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,100.0,99.5,100.0,89.0,93.0,92.5,96.2,,Shuo 2,,,DUMMY
+A0108,S0123,G0123,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,65.0,65.5,70.5,59.5,55.5,64.5,64.1,,Shuo 1,,,DUMMY
+A0109,S0124,G0124,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,74.0,77.0,60.5,75.0,76.0,72.5,72.2,,Shuo 3,,,DUMMY
+A0110,S0126,G0126,nilai_akhir_kelas,Shuo 2,T05,2026-07-09,66.0,69.5,66.0,63.0,55.5,62.5,64.7,,Shuo 3,,,DUMMY
+A0111,S0127,G0127,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,67.0,79.5,61.5,63.5,77.0,83.5,70.4,,Shuo 2,,,DUMMY
+A0112,S0128,G0128,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,79.0,87.0,78.5,77.5,85.5,71.5,80.1,,Shuo 3,,,DUMMY
+A0113,S0129,G0129,nilai_akhir_kelas,Shuo 1,T01,2026-07-09,66.0,81.0,81.5,68.0,68.0,65.0,72.6,,Shuo 2,,,DUMMY
+A0114,S0132,G0132,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,54.0,67.5,77.0,69.0,65.5,75.5,67.6,,Shuo 2,,,DUMMY
+A0115,S0133,G0133,nilai_akhir_kelas,Shuo 2,T02,2026-07-09,78.5,68.0,75.5,76.0,67.0,72.5,73.6,,Shuo 3,,,DUMMY
+A0116,S0134,G0134,nilai_akhir_kelas,Shuo 4,T05,2026-07-09,86.5,91.5,88.0,,93.0,83.5,,,Shuo 4,,skor_di_luar_rentang,DUMMY
+A0117,S0135,G0135,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,79.0,80.0,67.0,83.0,74.0,82.5,77.4,,Shuo 2,,,DUMMY
+A0118,S0137,G0137,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,58.0,65.5,76.5,78.5,72.0,58.5,68.8,,Shuo 2,,,DUMMY
+A0119,S0139,G0139,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,78.0,81.0,71.5,65.5,86.0,65.5,74.4,,Shuo 2,,,DUMMY
+A0120,S0141,G0141,nilai_akhir_kelas,Shuo 1,T02,2026-07-09,73.5,80.5,76.5,80.5,74.0,72.0,76.8,,Shuo 2,,,DUMMY
+A0121,S0144,G0144,nilai_akhir_kelas,Shuo 1,T05,2026-07-09,64.0,60.5,50.5,62.0,54.0,49.5,57.8,,Shuo 1,,,DUMMY
+A0122,S0145,G0145,nilai_akhir_kelas,Shuo 4,T01,2026-07-09,76.5,72.5,82.0,71.5,83.0,98.5,78.6,,Shuo 5,,,DUMMY
+A0123,S0147,G0147,nilai_akhir_kelas,Shuo 2,T01,2026-07-09,63.5,63.0,74.5,72.5,72.5,71.0,69.0,,Shuo 3,,,DUMMY
+A0124,S0148,G0148,nilai_akhir_kelas,Shuo 2,T04,2026-07-09,68.5,65.0,64.5,79.0,63.5,65.0,68.2,,Shuo 3,,,DUMMY
+A0125,S0150,G0150,nilai_akhir_kelas,Shuo 1,T04,2026-07-09,73.0,68.5,77.0,75.5,72.0,75.5,73.6,,Shuo 2,,,DUMMY
+A0126,S0278,G0322,pretest_wawancara,Shuo 3,T05,2026-07-09,49.0,35.5,43.0,50.0,46.0,44.0,44.5,,Shuo 1,Diturunkan: belum cukup lancar,,DUMMY
+A0127,S0292,G0343,pretest_wawancara,Shuo 3,T01,2026-07-09,67.0,67.0,67.0,66.5,62.5,61.0,65.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0128,S0307,G0364,pretest_wawancara,Shuo 3,T04,2026-07-09,67.0,72.0,77.0,73.5,64.5,81.5,72.5,,Shuo 3,,,DUMMY
+A0129,S0276,G0320,pretest_wawancara,Shuo 4,T04,2026-07-10,64.0,70.5,69.0,84.0,69.5,79.0,72.4,,Shuo 4,,,DUMMY
+A0130,S0294,G0345,pretest_wawancara,Shuo 3,T04,2026-07-10,98.5,99.0,98.0,88.5,95.0,88.0,95.1,,Shuo 3,,,DUMMY
+A0131,S0274,G0318,pretest_wawancara,Shuo 5,T05,2026-07-11,57.0,63.5,65.0,54.5,57.5,59.0,59.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0132,S0291,G0342,pretest_wawancara,Shuo 4,T05,2026-07-11,69.5,69.5,77.0,87.0,85.5,77.0,76.9,,Shuo 4,,,DUMMY
+A0133,S0293,G0344,pretest_wawancara,Shuo 3,T05,2026-07-11,69.0,58.5,53.5,63.5,58.5,60.0,60.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0134,S0299,G0350,pretest_wawancara,Shuo 4,T01,2026-07-12,70.5,67.5,72.0,84.5,69.0,73.0,73.1,,Shuo 4,,,DUMMY
+A0135,S0314,G0371,pretest_wawancara,Shuo 4,T05,2026-07-13,76.5,76.5,77.5,80.5,95.0,78.5,79.6,,Shuo 4,,,DUMMY
+A0136,S0318,G0376,pretest_wawancara,Shuo 4,T05,2026-07-13,80.0,77.0,84.0,71.5,76.5,74.5,77.6,,Shuo 4,,,DUMMY
+A0137,S0317,G0375,pretest_wawancara,Shuo 4,T05,2026-07-14,92.0,92.5,85.0,89.5,92.0,81.0,89.1,,Shuo 4,,,DUMMY
+A0138,S0321,G0383,pretest_wawancara,Shuo 5,T05,2026-07-17,100.0,76.5,100.0,88.5,92.5,80.5,90.3,,Shuo 5,,,DUMMY
+A0139,S0322,G0384,pretest_wawancara,Shuo 4,T05,2026-07-18,70.5,86.5,76.5,83.0,84.5,85.5,80.3,,Shuo 4,,,DUMMY
+A0140,S0326,G0393,pretest_wawancara,Shuo 3,T04,2026-07-22,57.5,64.0,66.0,67.0,58.5,61.5,62.9,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0141,S0336,G0410,pretest_wawancara,Shuo 3,T04,2026-07-24,75.5,77.0,91.5,76.0,83.5,72.0,79.6,,Shuo 3,,,DUMMY
+A0142,S0335,G0409,pretest_wawancara,Shuo 3,T05,2026-07-27,75.5,65.5,70.0,82.0,68.0,73.0,72.7,,Shuo 3,,,DUMMY
+A0143,S0348,G0428,pretest_wawancara,Shuo 4,T04,2026-07-28,96.5,82.0,97.5,100.0,100.0,84.5,93.6,,Shuo 4,,,DUMMY
+A0144,S0341,G0416,pretest_wawancara,Shuo 3,T01,2026-07-29,42.5,38.0,60.0,51.5,52.5,60.0,49.7,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0145,S0346,G0423,pretest_wawancara,Shuo 3,T05,2026-07-29,83.0,76.5,70.5,75.0,76.5,70.0,75.6,,Shuo 3,,,DUMMY
+A0146,S0351,G0432,pretest_wawancara,Shuo 3,T05,2026-07-29,56.5,58.0,66.0,57.0,57.5,50.5,58.3,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0147,S0353,G0434,pretest_wawancara,Shuo 3,T05,2026-07-29,79.5,70.5,70.0,77.5,74.5,78.5,74.8,,Shuo 3,,,DUMMY
+A0148,S0347,G0427,pretest_wawancara,Shuo 4,T01,2026-07-31,54.5,58.0,60.0,61.5,59.0,61.0,58.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0149,S0364,G0446,pretest_wawancara,Shuo 4,T01,2026-08-01,95.0,79.5,94.5,81.5,81.0,93.5,87.5,,Shuo 4,,,DUMMY
+A0150,S0362,G0444,pretest_wawancara,Shuo 3,T01,2026-08-02,53.5,55.0,59.5,51.5,50.0,58.5,54.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0151,S0373,G0459,pretest_wawancara,Shuo 3,T01,2026-08-02,84.5,89.0,96.5,79.0,77.0,76.5,85.2,,Shuo 3,,,DUMMY
+A0152,S0376,G0462,pretest_wawancara,Shuo 5,T05,2026-08-04,52.5,39.5,42.5,57.5,43.5,56.0,48.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0153,S0394,G0483,pretest_wawancara,Shuo 3,T01,2026-08-04,87.5,89.5,95.0,97.0,90.5,95.5,92.4,,Shuo 3,,,DUMMY
+A0154,S0153,G0153,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,64.5,69.0,73.0,80.5,74.5,83.0,73.2,,Shuo 2,,,DUMMY
+A0155,S0154,G0154,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,83.0,67.0,66.0,57.0,73.5,62.5,68.2,,Shuo 2,,,DUMMY
+A0156,S0156,G0156,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,67.0,68.0,70.0,81.0,67.5,69.5,70.9,,Shuo 2,,,DUMMY
+A0157,S0158,G0159,nilai_akhir_kelas,Shuo 2,T04,2026-08-06,54.5,33.5,52.0,40.0,53.5,68.5,48.2,,Shuo 2,,,DUMMY
+A0158,S0160,G0161,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,61.0,70.5,61.5,58.5,57.5,57.5,61.8,,Shuo 2,,,DUMMY
+A0159,S0161,G0162,nilai_akhir_kelas,Shuo 3,T02,2026-08-06,62.0,83.0,78.5,74.5,70.0,66.5,73.2,,Shuo 4,,,DUMMY
+A0160,S0162,G0163,nilai_akhir_kelas,Shuo 4,T02,2026-08-06,75.0,75.0,70.0,64.0,63.0,77.0,70.8,,Shuo 5,,,DUMMY
+A0161,S0165,G0166,nilai_akhir_kelas,Shuo 2,T02,2026-08-06,57.5,80.0,65.0,70.5,62.0,58.5,66.6,,Shuo 3,,,DUMMY
+A0162,S0166,G0167,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,47.5,62.0,58.5,57.0,38.5,71.0,56.0,,Shuo 1,,,DUMMY
+A0163,S0017,G0176,nilai_akhir_kelas,Shuo 2,T02,2026-08-06,73.5,63.5,56.0,62.0,43.5,54.0,60.8,,Shuo 3,,,DUMMY
+A0164,S0175,G0179,nilai_akhir_kelas,Shuo 3,T05,2026-08-06,87.5,86.0,80.5,84.0,77.0,79.0,83.2,,Shuo 4,,,DUMMY
+A0165,S0176,G0180,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,77.0,70.5,84.0,70.0,69.5,70.0,74.2,,Shuo 3,,,DUMMY
+A0166,S0177,G0181,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,86.0,82.5,89.5,91.5,80.5,86.0,86.6,,Shuo 2,,,DUMMY
+A0167,S0179,G0183,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,94.0,82.0,92.0,81.0,98.5,83.0,88.0,,Shuo 2,,,DUMMY
+A0168,S0180,G0184,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,69.0,53.0,56.5,50.5,65.0,72.5,59.6,,Shuo 1,,,DUMMY
+A0169,S0064,G0187,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,73.5,67.5,63.5,69.5,65.0,67.5,68.1,,Shuo 3,,,DUMMY
+A0170,S0039,G0188,nilai_akhir_kelas,Shuo 3,T02,2026-08-06,74.0,75.0,89.5,70.5,71.0,89.0,77.8,,Shuo 4,,,DUMMY
+A0171,S0182,G0190,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,81.5,91.5,74.5,76.0,88.5,91.0,82.6,,Shuo 2,,,DUMMY
+A0172,S0183,G0191,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,54.0,58.0,75.0,64.5,78.5,64.5,64.6,,Shuo 2,,,DUMMY
+A0173,S0184,G0192,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,59.5,67.5,64.5,76.5,68.5,67.5,67.2,,Shuo 3,,,DUMMY
+A0174,S0185,G0193,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,63.5,77.0,72.5,69.0,64.5,69.0,69.8,,Shuo 1,,,DUMMY
+A0175,S0030,G0195,nilai_akhir_kelas,Shuo 2,T04,2026-08-06,66.5,68.5,83.0,75.5,67.0,70.5,72.4,,Shuo 3,,,DUMMY
+A0176,S0188,G0199,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,44.5,50.5,50.0,41.5,57.0,57.0,48.7,,Shuo 1,,,DUMMY
+A0177,S0189,G0200,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,69.0,67.5,69.5,70.5,58.5,74.0,68.6,,Shuo 2,,,DUMMY
+A0178,S0190,G0204,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,53.0,53.5,58.0,49.5,36.5,46.0,51.1,,Shuo 1,,,DUMMY
+A0179,S0192,G0206,nilai_akhir_kelas,Shuo 3,T02,2026-08-06,77.0,80.5,84.5,84.0,83.0,77.5,81.2,,Shuo 4,,,DUMMY
+A0180,S0193,G0207,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,59.5,66.0,53.5,55.0,64.0,44.0,57.6,,Shuo 1,,,DUMMY
+A0181,S0194,G0208,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,68.5,50.0,53.5,51.5,58.5,67.0,57.3,,Shuo 1,,,DUMMY
+A0182,S0195,G0209,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,62.5,75.5,67.5,63.5,69.0,68.0,67.5,,Shuo 2,,,DUMMY
+A0183,S0197,G0211,nilai_akhir_kelas,Shuo 4,T01,2026-08-06,66.5,79.5,60.0,84.0,75.0,89.0,74.4,,Shuo 5,,,DUMMY
+A0184,S0198,G0212,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,61.0,45.0,61.0,54.0,53.0,48.5,54.4,,Shuo 1,,,DUMMY
+A0185,S0200,G0214,nilai_akhir_kelas,Shuo 4,T05,2026-08-06,99.0,97.0,91.0,100.0,93.5,98.5,96.6,,Shuo 5,,,DUMMY
+A0186,S0080,G0215,nilai_akhir_kelas,Shuo 5,T02,2026-08-06,84.0,89.5,100.0,86.5,91.5,78.0,89.0,,Shuo 5,,,DUMMY
+A0187,S0203,G0218,nilai_akhir_kelas,Shuo 3,T05,2026-08-06,77.0,74.5,76.5,70.5,84.0,73.5,75.4,,Shuo 4,,,DUMMY
+A0188,S0204,G0219,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,90.0,81.0,87.0,90.5,83.0,100.0,88.0,,Shuo 3,,,DUMMY
+A0189,S0207,G0222,nilai_akhir_kelas,Shuo 4,T04,2026-08-06,77.5,93.5,86.5,81.0,87.5,78.5,84.3,,Shuo 5,,,DUMMY
+A0190,S0055,G0225,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,79.5,80.0,88.5,75.5,73.5,74.5,79.5,,Shuo 3,,,DUMMY
+A0191,S0208,G0228,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,65.5,82.5,82.5,92.5,67.5,90.0,80.4,,Shuo 2,,,DUMMY
+A0192,S0212,G0232,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,71.5,66.5,76.5,75.5,67.5,64.5,71.2,,Shuo 2,,,DUMMY
+A0193,S0214,G0234,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,88.5,69.5,100.0,78.0,92.5,82.5,84.7,,Shuo 2,,,DUMMY
+A0194,S0216,G0236,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,82.0,89.0,89.0,82.0,78.0,78.5,84.0,,Shuo 3,,,DUMMY
+A0195,S0217,G0237,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,59.0,62.5,53.5,54.0,58.0,57.5,57.4,,Shuo 2,,,DUMMY
+A0196,S0027,G0238,nilai_akhir_kelas,Shuo 3,T02,2026-08-06,76.0,73.0,60.5,74.5,71.5,75.5,71.5,,Shuo 4,,,DUMMY
+A0197,S0088,G0239,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,65.0,53.0,65.5,57.5,56.0,70.5,60.9,,Shuo 2,,,DUMMY
+A0198,S0089,G0240,nilai_akhir_kelas,Shuo 3,T02,2026-08-06,80.5,88.5,90.5,86.0,91.5,89.0,87.2,,Shuo 3,,,DUMMY
+A0199,S0218,G0241,nilai_akhir_kelas,Shuo 2,T02,2026-08-06,71.5,76.5,73.0,71.0,75.0,69.5,72.9,,Shuo 3,,,DUMMY
+A0200,S0220,G0243,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,81.5,71.0,76.5,74.0,68.0,77.0,75.1,,Shuo 1,,,DUMMY
+A0201,S0221,G0244,nilai_akhir_kelas,Shuo 2,T04,2026-08-06,61.5,74.0,63.5,76.5,68.0,77.5,69.6,,Shuo 3,,,DUMMY
+A0202,S0222,G0245,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,65.0,77.5,80.5,71.0,67.5,71.0,72.6,,Shuo 2,,,DUMMY
+A0203,S0223,G0246,nilai_akhir_kelas,Shuo 3,T01,2026-08-06,81.5,80.5,73.5,82.0,90.5,81.0,80.6,,Shuo 4,,,DUMMY
+A0204,S0225,G0248,nilai_akhir_kelas,Shuo 3,T01,2026-08-06,85.5,77.0,84.5,81.5,81.0,83.0,82.1,,Shuo 4,,,DUMMY
+A0205,S0226,G0249,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,67.0,70.5,66.5,84.0,72.5,73.5,72.2,,Shuo 2,,,DUMMY
+A0206,S0133,G0250,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,91.5,83.5,79.5,94.5,87.0,100.0,88.5,,Shuo 3,,,DUMMY
+A0207,S0118,G0251,nilai_akhir_kelas,Shuo 4,T02,2026-08-06,88.5,71.5,93.5,82.0,88.0,88.5,84.8,,Shuo 5,,,DUMMY
+A0208,S0056,G0252,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,67.5,79.0,70.0,71.0,67.5,73.5,71.6,,Shuo 3,,,DUMMY
+A0209,S0227,G0253,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,61.5,56.5,63.0,59.0,70.0,61.0,61.1,,Shuo 2,,,DUMMY
+A0210,S0231,G0257,nilai_akhir_kelas,Shuo 2,T04,2026-08-06,89.0,77.0,68.5,91.0,84.5,78.5,81.4,,Shuo 2,,,DUMMY
+A0211,S0232,G0258,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,39.0,52.0,36.0,44.5,49.0,57.0,44.9,,Shuo 2,,,DUMMY
+A0212,S0233,G0259,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,78.0,82.5,78.5,79.5,72.5,72.5,78.2,,Shuo 2,,,DUMMY
+A0213,S0234,G0260,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,69.5,73.0,65.0,65.5,57.0,65.0,66.8,,Shuo 2,,,DUMMY
+A0214,S0114,G0263,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,76.5,69.5,83.5,70.0,76.0,77.0,75.2,,Shuo 2,,,DUMMY
+A0215,S0049,G0265,nilai_akhir_kelas,Shuo 5,T01,2026-08-06,87.5,100.0,86.0,92.0,92.0,85.0,90.8,,Shuo 5,,,DUMMY
+A0216,S0123,G0266,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,72.0,81.5,72.0,79.5,78.5,76.5,76.5,,Shuo 2,,,DUMMY
+A0217,S0237,G0269,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,87.0,79.5,80.5,84.0,76.0,81.5,82.0,,Shuo 2,,,DUMMY
+A0218,S0238,G0270,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,76.0,80.5,76.5,85.0,69.5,73.0,77.9,,Shuo 3,,,DUMMY
+A0219,S0239,G0271,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,64.5,66.0,59.0,70.5,60.0,58.5,63.9,,Shuo 2,,,DUMMY
+A0220,S0240,G0272,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,61.0,62.5,60.0,63.5,69.0,64.5,62.8,,Shuo 3,,,DUMMY
+A0221,S0241,G0273,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,87.0,76.0,88.5,77.0,85.0,77.0,81.9,,Shuo 3,,,DUMMY
+A0222,S0242,G0274,nilai_akhir_kelas,Shuo 5,T02,2026-08-06,86.5,86.5,83.5,100.0,99.0,90.5,90.2,,Shuo 5,,,DUMMY
+A0223,S0245,G0277,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,61.5,46.0,60.0,62.5,58.0,64.0,58.2,,Shuo 1,,,DUMMY
+A0224,S0246,G0278,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,72.0,74.5,83.5,75.5,68.0,94.0,77.3,,Shuo 1,,,DUMMY
+A0225,S0248,G0280,nilai_akhir_kelas,Shuo 3,T04,2026-08-06,87.5,90.0,82.5,73.5,74.0,89.5,83.1,,Shuo 4,,,DUMMY
+A0226,S0249,G0281,nilai_akhir_kelas,Shuo 2,T02,2026-08-06,63.0,69.5,59.5,66.5,60.5,70.5,64.8,,Shuo 3,,,DUMMY
+A0227,S0052,G0283,nilai_akhir_kelas,Shuo 2,T04,2026-08-06,84.0,70.5,85.5,85.5,90.0,96.0,83.7,,Shuo 3,,,DUMMY
+A0228,S0099,G0284,nilai_akhir_kelas,Shuo 3,T01,2026-08-06,76.0,88.0,81.0,89.0,80.5,81.5,83.0,,Shuo 4,,,DUMMY
+A0229,S0102,G0285,nilai_akhir_kelas,Shuo 3,T02,2026-08-06,66.0,72.0,66.5,66.5,80.5,76.0,69.8,,Shuo 3,,,DUMMY
+A0230,S0141,G0287,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,62.0,66.0,70.5,69.0,74.5,77.5,68.7,,Shuo 3,,,DUMMY
+A0231,S0031,G0289,nilai_akhir_kelas,Shuo 3,T05,2026-08-06,80.5,82.0,78.0,75.5,66.5,81.0,78.0,,Shuo 4,,,DUMMY
+A0232,S0255,G0294,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,55.0,68.5,62.5,66.5,56.0,71.0,63.2,,Shuo 3,,,DUMMY
+A0233,S0256,G0295,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,59.5,62.0,62.0,57.0,56.5,59.0,59.6,,Shuo 1,,,DUMMY
+A0234,S0258,G0297,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,69.5,72.5,67.5,80.5,82.5,81.5,74.4,,Shuo 2,,,DUMMY
+A0235,S0259,G0298,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,95.0,88.5,74.0,85.0,98.5,77.5,86.1,,Shuo 3,,,DUMMY
+A0236,S0262,G0301,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,41.5,46.5,52.5,43.5,41.5,52.5,46.2,,Shuo 2,,,DUMMY
+A0237,S0265,G0304,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,72.0,68.0,64.0,77.0,71.5,62.0,69.6,,Shuo 2,,,DUMMY
+A0238,S0117,G0305,nilai_akhir_kelas,Shuo 2,T04,2026-08-06,63.0,61.0,68.0,66.0,65.5,68.5,65.0,,Shuo 3,,,DUMMY
+A0239,S0038,G0306,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,66.0,63.0,65.5,73.5,65.5,57.5,65.9,,Shuo 2,,,DUMMY
+A0240,S0266,G0307,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,58.0,73.5,64.5,63.5,68.5,57.5,64.5,,Shuo 2,,,DUMMY
+A0241,S0268,G0309,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,71.5,62.0,63.0,73.0,80.5,71.5,69.1,,Shuo 3,,,DUMMY
+A0242,S0270,G0311,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,77.0,77.0,93.0,78.0,81.5,71.5,80.3,,Shuo 3,,,DUMMY
+A0243,S0273,G0314,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,78.0,65.5,67.0,74.5,74.5,54.5,69.9,,Shuo 3,,,DUMMY
+A0244,S0087,G0315,nilai_akhir_kelas,Shuo 3,T04,2026-08-06,83.5,69.0,93.0,93.0,89.0,86.5,85.3,,Shuo 4,,,DUMMY
+A0245,S0135,G0316,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,62.0,54.0,50.0,61.5,57.5,66.0,57.8,,Shuo 2,,,DUMMY
+A0246,S0100,G0317,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,69.5,68.0,64.0,64.0,70.0,61.0,66.2,,Shuo 3,,,DUMMY
+A0247,S0274,G0318,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,71.5,70.5,80.5,72.5,78.5,67.0,73.6,,Shuo 3,,,DUMMY
+A0248,S0276,G0320,nilai_akhir_kelas,Shuo 4,T05,2026-08-06,69.5,80.5,74.0,82.5,74.5,83.0,77.0,,Shuo 4,,,DUMMY
+A0249,S0277,G0321,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,59.0,62.0,66.0,65.5,52.5,67.0,62.5,,Shuo 2,,,DUMMY
+A0250,S0278,G0322,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,75.5,72.0,82.5,77.0,81.5,84.5,78.0,,Shuo 2,,,DUMMY
+A0251,S0279,G0323,nilai_akhir_kelas,Shuo 2,T02,2026-08-06,74.5,73.5,67.0,72.5,81.0,72.0,72.8,,Shuo 3,,,DUMMY
+A0252,S0280,G0324,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,65.0,63.0,55.0,69.5,82.0,71.0,65.8,,Shuo 2,,,DUMMY
+A0253,S0286,G0330,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,68.5,61.0,58.5,69.0,70.0,59.0,64.3,,Shuo 1,,,DUMMY
+A0254,S0084,G0331,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,85.0,85.0,61.0,75.5,66.5,65.0,74.4,,Shuo 3,,,DUMMY
+A0255,S0018,G0332,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,70.0,73.5,70.5,67.5,72.5,75.5,71.1,,Shuo 2,,,DUMMY
+A0256,S0058,G0333,nilai_akhir_kelas,Shuo 3,T01,2026-08-06,76.5,53.0,78.0,77.5,85.0,86.5,74.2,,Shuo 4,,,DUMMY
+A0257,S0101,G0334,nilai_akhir_kelas,Shuo 3,T04,2026-08-06,83.0,89.0,89.0,92.0,89.5,82.5,87.8,,Shuo 4,,,DUMMY
+A0258,S0076,G0335,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,57.5,48.5,45.5,61.0,61.5,54.0,54.0,,Shuo 1,,,DUMMY
+A0259,S0083,G0336,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,92.5,84.0,83.5,65.0,82.5,75.5,80.8,,Shuo 2,,,DUMMY
+A0260,S0287,G0338,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,73.5,74.5,76.0,81.5,74.5,74.0,76.0,,Shuo 2,,,DUMMY
+A0261,S0288,G0339,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,67.0,65.5,69.5,56.0,62.5,52.0,63.0,,Shuo 2,,,DUMMY
+A0262,S0289,G0340,nilai_akhir_kelas,Shuo 1,T01,2026-08-06,70.0,59.5,61.0,64.5,55.0,80.0,64.5,,Shuo 2,,,DUMMY
+A0263,S0290,G0341,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,60.0,75.0,65.0,72.5,60.0,75.0,68.0,,Shuo 1,,,DUMMY
+A0264,S0292,G0343,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,84.5,83.5,83.0,78.5,72.5,80.5,81.2,,Shuo 3,,,DUMMY
+A0265,S0293,G0344,nilai_akhir_kelas,Shuo 2,T01,2026-08-06,79.5,88.0,73.0,75.5,67.0,74.5,77.4,,Shuo 2,,,DUMMY
+A0266,S0294,G0345,nilai_akhir_kelas,Shuo 3,T02,2026-08-06,90.5,72.5,69.0,81.5,77.5,70.0,77.4,,Shuo 4,,,DUMMY
+A0267,S0295,G0346,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,76.0,52.5,54.5,69.0,59.5,54.5,61.8,,Shuo 2,,,DUMMY
+A0268,S0296,G0347,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,72.5,66.0,75.0,64.0,70.0,67.5,69.2,,Shuo 2,,,DUMMY
+A0269,S0297,G0348,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,71.5,58.0,71.5,70.5,75.5,72.5,69.1,,Shuo 3,,,DUMMY
+A0270,S0299,G0350,nilai_akhir_kelas,Shuo 4,T05,2026-08-06,91.5,87.0,77.0,90.0,85.0,81.5,85.8,,Shuo 5,,,DUMMY
+A0271,S0041,G0356,nilai_akhir_kelas,Shuo 2,T05,2026-08-06,44.5,58.0,48.0,54.0,36.5,36.5,48.2,,Shuo 2,,,DUMMY
+A0272,S0107,G0359,nilai_akhir_kelas,Shuo 3,T04,2026-08-06,82.5,84.5,80.5,97.0,90.0,88.0,86.7,,Shuo 4,,,DUMMY
+A0273,S0304,G0361,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,84.0,78.0,82.0,70.0,81.5,81.0,79.1,,Shuo 2,,,DUMMY
+A0274,S0306,G0363,nilai_akhir_kelas,Shuo 1,T05,2026-08-06,37.0,39.5,49.0,55.5,35.5,44.0,44.2,,Shuo 1,,,DUMMY
+A0275,S0307,G0364,nilai_akhir_kelas,Shuo 3,T04,2026-08-06,,86.5,84.5,89.5,91.5,89.0,,,Shuo 4,,skor_hilang,DUMMY
+A0276,S0311,G0368,nilai_akhir_kelas,Shuo 1,T02,2026-08-06,80.5,64.5,77.5,63.5,76.5,77.5,72.6,,Shuo 2,,,DUMMY
+A0277,S0314,G0371,nilai_akhir_kelas,Shuo 4,T02,2026-08-06,84.5,88.0,65.5,74.5,66.0,70.5,76.1,,Shuo 5,,,DUMMY
+A0278,S0315,G0372,nilai_akhir_kelas,Shuo 1,T04,2026-08-06,69.5,45.0,64.0,56.0,51.5,52.0,57.3,,Shuo 1,,,DUMMY
+A0279,S0393,G0482,pretest_wawancara,Shuo 3,T05,2026-08-06,55.5,76.0,60.0,81.0,81.5,70.0,69.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0280,S0395,G0484,pretest_wawancara,Shuo 3,T04,2026-08-06,100.0,96.0,93.0,83.5,93.0,100.0,93.8,,Shuo 3,,,DUMMY
+A0281,S0398,G0487,pretest_wawancara,Shuo 4,T05,2026-08-06,70.0,68.5,75.5,93.5,93.0,76.5,78.4,,Shuo 4,,,DUMMY
+A0282,S0399,G0488,pretest_wawancara,Shuo 3,T05,2026-08-07,84.5,57.5,73.5,82.5,66.0,71.5,73.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0283,S0421,G0519,pretest_wawancara,Shuo 4,T04,2026-08-07,60.0,65.5,55.0,69.0,53.5,68.0,62.1,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0284,S0441,G0548,pretest_wawancara,Shuo 3,T05,2026-08-07,70.0,61.5,50.5,46.0,60.0,55.5,57.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0285,S0484,G0611,pretest_wawancara,Shuo 3,T05,2026-08-08,69.5,75.5,80.5,87.5,88.5,92.0,80.6,,Shuo 3,,,DUMMY
+A0286,S0492,G0619,pretest_wawancara,Shuo 3,T04,2026-08-08,75.0,81.5,92.0,84.5,75.0,91.5,83.3,,Shuo 3,,,DUMMY
+A0287,S0426,G0524,pretest_wawancara,Shuo 4,T05,2026-08-09,62.5,63.5,70.0,70.5,73.5,76.5,68.3,,Shuo 3,Diturunkan: belum cukup lancar,,DUMMY
+A0288,S0445,G0552,pretest_wawancara,Shuo 3,T05,2026-08-09,37.5,41.0,49.5,48.5,31.5,53.0,43.8,,Shuo 1,Diturunkan: belum cukup lancar,,DUMMY
+A0289,S0473,G0600,pretest_wawancara,Shuo 3,T01,2026-08-09,40.5,31.0,43.0,27.5,43.0,30.0,35.7,,Shuo 1,Diturunkan: belum cukup lancar,,DUMMY
+A0290,S0455,G0575,pretest_wawancara,Shuo 4,T04,2026-08-10,76.5,71.5,63.5,71.0,78.0,73.0,71.6,,Shuo 4,,,DUMMY
+A0291,S0477,G0604,pretest_wawancara,Shuo 3,T05,2026-08-10,63.5,76.5,64.0,64.0,56.5,54.0,64.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0292,S0504,G0642,pretest_wawancara,Shuo 3,T01,2026-08-10,64.0,58.5,57.0,76.5,70.0,73.5,65.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0293,S0510,G0648,pretest_wawancara,Shuo 4,T05,2026-08-10,87.5,91.5,86.0,86.5,71.0,81.5,85.6,,Shuo 4,,,DUMMY
+A0294,S0468,G0588,pretest_wawancara,Shuo 4,T04,2026-08-11,65.5,60.0,59.5,75.0,55.0,69.0,64.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0295,S0475,G0602,pretest_wawancara,Shuo 3,T04,2026-08-11,65.0,77.5,65.0,66.5,57.5,63.5,66.9,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0296,S0495,G0622,pretest_wawancara,Shuo 4,T05,2026-08-11,55.5,62.5,77.5,57.5,67.5,65.5,63.9,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0297,S0497,G0635,pretest_wawancara,Shuo 3,T04,2026-08-11,72.5,64.0,73.5,55.0,60.5,53.0,64.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0298,S0520,G0659,pretest_wawancara,Shuo 4,T01,2026-08-21,85.5,87.0,89.5,96.5,93.0,90.0,90.0,,Shuo 4,,,DUMMY
+A0299,S0518,G0657,pretest_wawancara,Shuo 3,T01,2026-08-23,69.0,64.0,81.5,66.0,71.5,63.0,69.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0300,S0526,G0669,pretest_wawancara,Shuo 3,T04,2026-08-27,61.0,74.0,77.0,74.0,86.0,66.5,72.4,,Shuo 3,,,DUMMY
+A0301,S0553,G0714,pretest_wawancara,Shuo 4,T05,2026-09-01,80.5,78.5,92.0,75.5,91.0,88.5,83.2,,Shuo 4,,,DUMMY
+A0302,S0316,G0374,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,65.0,68.5,59.5,57.5,63.0,59.5,62.4,,Shuo 3,,,DUMMY
+A0303,S0317,G0375,nilai_akhir_kelas,Shuo 4,T05,2026-09-04,87.0,80.5,98.0,79.5,90.5,84.0,86.4,,Shuo 5,,,DUMMY
+A0304,S0318,G0376,nilai_akhir_kelas,Shuo 4,T01,2026-09-04,70.0,82.5,71.5,79.0,82.5,88.5,77.7,,Shuo 5,,,DUMMY
+A0305,S0226,G0378,nilai_akhir_kelas,Shuo 3,T01,2026-09-04,91.5,86.0,94.5,85.5,89.0,85.0,88.9,,Shuo 4,,,DUMMY
+A0306,S0315,G0379,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,100.0,99.0,93.0,85.5,91.5,100.0,94.6,,Shuo 2,,,DUMMY
+A0307,S0319,G0381,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,43.5,47.5,46.5,43.0,45.5,40.5,44.7,,Shuo 1,,,DUMMY
+A0308,S0321,G0383,nilai_akhir_kelas,Shuo 5,T05,2026-09-04,100.0,100.0,100.0,98.0,99.0,98.5,99.4,,Shuo 5,,,DUMMY
+A0309,S0323,G0385,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,69.5,70.5,75.0,68.0,61.5,66.5,69.4,,Shuo 2,,,DUMMY
+A0310,S0324,G0386,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,51.5,52.5,45.5,59.0,50.5,50.5,51.8,,Shuo 1,,,DUMMY
+A0311,S0027,G0388,nilai_akhir_kelas,Shuo 4,T02,2026-09-04,55.5,62.5,66.0,51.0,63.0,55.5,58.9,,Shuo 4,,,DUMMY
+A0312,S0325,G0391,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,70.5,62.5,60.5,62.0,67.5,56.0,63.4,,Shuo 3,,,DUMMY
+A0313,S0326,G0393,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,57.0,58.5,65.0,57.5,51.0,49.0,57.6,,Shuo 2,,,DUMMY
+A0314,S0328,G0396,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,80.5,75.0,77.5,89.0,78.0,77.0,79.9,,Shuo 3,,,DUMMY
+A0315,S0329,G0397,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,71.0,63.0,75.5,60.0,77.5,69.5,68.6,,Shuo 2,,,DUMMY
+A0316,S0293,G0402,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,64.5,75.0,75.5,87.5,62.5,73.0,74.0,,Shuo 3,,,DUMMY
+A0317,S0223,G0404,nilai_akhir_kelas,Shuo 4,T05,2026-09-04,76.0,86.0,86.5,72.5,75.0,75.5,79.2,,Shuo 5,,,DUMMY
+A0318,S0296,G0405,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,72.0,61.0,73.0,69.5,61.0,66.5,67.9,,Shuo 3,,,DUMMY
+A0319,S0335,G0409,nilai_akhir_kelas,Shuo 3,T05,2026-09-04,62.5,73.5,67.5,70.0,68.0,82.5,69.8,,Shuo 3,,,DUMMY
+A0320,S0340,G0415,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,64.5,67.5,78.0,69.5,67.5,80.5,70.7,,Shuo 2,,,DUMMY
+A0321,S0341,G0416,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,87.0,69.5,62.0,79.5,69.0,72.5,73.8,,Shuo 3,,,DUMMY
+A0322,S0204,G0419,nilai_akhir_kelas,Shuo 3,T04,2026-09-04,91.0,82.5,92.5,98.5,88.5,84.0,90.2,,Shuo 3,,,DUMMY
+A0323,S0344,G0421,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,82.0,61.5,61.5,60.5,72.5,68.0,67.2,,Shuo 3,,,DUMMY
+A0324,S0346,G0423,nilai_akhir_kelas,Shuo 3,T04,2026-09-04,71.5,79.5,64.0,65.5,72.5,88.0,72.2,,Shuo 4,,,DUMMY
+A0325,S0279,G0425,nilai_akhir_kelas,Shuo 3,T02,2026-09-04,84.0,79.0,85.0,69.0,91.5,72.5,79.8,,Shuo 4,,,DUMMY
+A0326,S0153,G0426,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,83.0,78.5,71.5,77.0,79.0,75.5,77.4,,Shuo 3,,,DUMMY
+A0327,S0347,G0427,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,87.5,77.0,80.5,82.5,75.0,76.5,80.6,,Shuo 3,,,DUMMY
+A0328,S0348,G0428,nilai_akhir_kelas,Shuo 4,T05,2026-09-04,91.0,99.0,86.5,92.0,94.5,87.0,91.9,,Shuo 5,,,DUMMY
+A0329,S0349,G0430,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,71.5,75.5,76.0,64.5,67.0,75.5,71.8,,Shuo 2,,,DUMMY
+A0330,S0351,G0432,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,90.5,71.5,92.5,80.0,74.5,,,,Shuo 3,,skor_di_luar_rentang,DUMMY
+A0331,S0353,G0434,nilai_akhir_kelas,Shuo 3,T01,2026-09-04,91.0,100.0,89.5,86.0,92.0,91.5,91.7,,Shuo 4,,,DUMMY
+A0332,S0354,G0435,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,55.0,66.0,54.0,59.5,57.0,65.5,59.2,,Shuo 2,,,DUMMY
+A0333,S0356,G0437,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,48.5,51.5,69.5,51.5,47.0,47.0,53.6,,Shuo 1,,,DUMMY
+A0334,S0357,G0439,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,59.5,60.0,44.0,48.0,44.0,49.5,51.6,,Shuo 1,,,DUMMY
+A0335,S0358,G0440,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,79.0,80.5,74.0,76.5,79.0,75.5,77.4,,Shuo 3,,,DUMMY
+A0336,S0361,G0443,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,55.5,54.5,86.5,76.0,75.0,61.0,68.1,,Shuo 3,,,DUMMY
+A0337,S0364,G0446,nilai_akhir_kelas,Shuo 4,T04,2026-09-04,87.5,78.0,82.5,79.0,82.5,78.5,81.5,,Shuo 4,,,DUMMY
+A0338,S0292,G0447,nilai_akhir_kelas,Shuo 4,T04,2026-09-04,88.5,82.0,85.0,84.0,90.0,86.5,85.6,,Shuo 5,,,DUMMY
+A0339,S0365,G0449,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,77.5,60.0,67.0,70.0,61.0,62.5,67.2,,Shuo 2,,,DUMMY
+A0340,S0366,G0450,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,65.5,65.0,73.0,55.5,79.0,69.0,66.6,,Shuo 3,,,DUMMY
+A0341,S0369,G0453,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,67.0,50.5,79.5,74.0,61.0,75.0,67.8,,Shuo 2,,,DUMMY
+A0342,S0371,G0455,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,69.5,77.5,61.5,67.0,86.0,80.0,71.7,,Shuo 3,,,DUMMY
+A0343,S0258,G0458,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,74.5,82.0,83.0,71.5,84.0,72.0,77.8,,Shuo 3,,,DUMMY
+A0344,S0373,G0459,nilai_akhir_kelas,Shuo 3,T04,2026-09-04,91.0,92.0,100.0,96.0,89.5,100.0,94.8,,Shuo 4,,,DUMMY
+A0345,S0374,G0460,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,50.5,66.0,54.0,55.0,61.0,44.0,55.6,,Shuo 1,,,DUMMY
+A0346,S0376,G0462,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,58.5,70.0,61.5,76.5,58.5,62.0,65.4,,Shuo 3,,,DUMMY
+A0347,S0377,G0463,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,,85.0,79.5,72.5,67.5,71.5,,,Shuo 2,,skor_hilang,DUMMY
+A0348,S0378,G0464,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,61.5,65.0,44.5,59.5,64.5,62.5,58.8,,Shuo 1,,,DUMMY
+A0349,S0379,G0465,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,55.0,62.5,63.0,67.0,67.5,63.0,62.6,,Shuo 2,,,DUMMY
+A0350,S0380,G0466,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,60.5,74.5,59.5,83.0,62.5,79.0,69.6,,Shuo 3,,,DUMMY
+A0351,S0381,G0467,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,67.0,70.0,69.0,63.0,67.0,69.5,67.4,,Shuo 2,,,DUMMY
+A0352,S0383,G0469,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,,76.0,71.5,67.5,64.5,71.0,,,Shuo 2,,skor_hilang,DUMMY
+A0353,S0384,G0470,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,74.5,84.0,80.0,80.0,70.0,72.0,77.9,,Shuo 2,,,DUMMY
+A0354,S0392,G0478,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,77.0,75.5,71.0,63.0,70.5,72.5,71.6,,Shuo 2,,,DUMMY
+A0355,S0133,G0479,nilai_akhir_kelas,Shuo 3,T01,2026-09-04,87.5,90.0,85.0,92.5,99.5,99.0,90.9,,Shuo 4,,,DUMMY
+A0356,S0227,G0480,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,84.0,78.5,69.0,90.5,79.0,76.0,79.9,,Shuo 3,,,DUMMY
+A0357,S0266,G0481,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,64.0,69.0,64.0,73.0,48.0,57.5,64.6,,Shuo 3,,,DUMMY
+A0358,S0393,G0482,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,72.5,85.5,81.0,73.0,88.0,84.0,79.6,,Shuo 3,,,DUMMY
+A0359,S0394,G0483,nilai_akhir_kelas,Shuo 3,T04,2026-09-04,64.5,79.0,74.5,74.5,67.0,71.5,72.4,,Shuo 4,,,DUMMY
+A0360,S0395,G0484,nilai_akhir_kelas,Shuo 3,T02,2026-09-04,87.5,85.0,84.5,88.5,76.0,77.0,84.4,,Shuo 4,,,DUMMY
+A0361,S0398,G0487,nilai_akhir_kelas,Shuo 4,T05,2026-09-04,,84.0,87.5,78.0,76.0,81.0,,,Shuo 5,,skor_hilang,DUMMY
+A0362,S0399,G0488,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,66.5,72.0,70.5,60.5,77.0,74.5,69.1,,Shuo 3,,,DUMMY
+A0363,S0402,G0491,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,78.0,88.0,79.0,90.5,76.0,62.5,80.9,,Shuo 2,,,DUMMY
+A0364,S0405,G0494,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,66.5,72.5,52.5,64.5,62.0,67.5,64.2,,Shuo 3,,,DUMMY
+A0365,S0406,G0495,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,59.5,66.0,59.5,57.0,68.0,73.0,62.5,,Shuo 3,,,DUMMY
+A0366,S0407,G0496,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,60.5,80.0,64.0,66.5,63.0,69.0,67.4,,Shuo 2,,,DUMMY
+A0367,S0408,G0497,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,,55.5,61.5,70.0,65.0,78.5,,,Shuo 3,,skor_hilang,DUMMY
+A0368,S0064,G0498,nilai_akhir_kelas,Shuo 3,T02,2026-09-04,78.0,80.0,73.0,86.0,78.5,71.5,78.4,,Shuo 4,,,DUMMY
+A0369,S0102,G0499,nilai_akhir_kelas,Shuo 3,T04,2026-09-04,74.0,81.0,70.5,68.0,78.0,64.5,73.0,,Shuo 4,,,DUMMY
+A0370,S0413,G0508,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,81.5,79.0,88.5,81.0,78.5,88.5,82.7,,Shuo 3,,,DUMMY
+A0371,S0415,G0510,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,89.0,77.0,97.5,66.5,86.0,76.5,82.2,,Shuo 2,,,DUMMY
+A0372,S0416,G0511,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,53.5,55.0,56.5,55.0,62.5,58.5,56.1,,Shuo 1,,,DUMMY
+A0373,S0417,G0512,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,67.0,61.5,71.0,56.5,55.0,65.0,63.2,,Shuo 3,,,DUMMY
+A0374,S0185,G0514,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,53.5,67.0,66.0,58.5,56.5,65.5,61.2,,Shuo 2,,,DUMMY
+A0375,S0180,G0516,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,71.5,71.0,75.5,69.0,77.5,74.5,72.6,,Shuo 2,,,DUMMY
+A0376,S0419,G0517,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,47.5,77.5,78.0,69.5,78.5,76.0,70.0,,Shuo 3,,,DUMMY
+A0377,S0421,G0519,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,91.5,67.0,69.0,67.0,84.5,79.0,75.2,,Shuo 2,,,DUMMY
+A0378,S0424,G0522,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,72.5,70.5,66.5,69.0,71.0,78.0,70.6,,Shuo 2,,,DUMMY
+A0379,S0425,G0523,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,64.5,70.0,53.5,69.0,76.0,66.5,65.6,,Shuo 2,,,DUMMY
+A0380,S0426,G0524,nilai_akhir_kelas,Shuo 3,T01,2026-09-04,94.5,82.5,78.5,88.5,89.0,87.0,86.4,,Shuo 4,,,DUMMY
+A0381,S0430,G0528,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,56.5,47.5,64.0,62.0,58.0,54.5,57.2,,Shuo 1,,,DUMMY
+A0382,S0431,G0529,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,66.5,57.5,53.5,84.0,71.5,65.0,65.9,,Shuo 2,,,DUMMY
+A0383,S0433,G0531,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,55.5,55.5,76.5,63.5,57.0,60.0,61.9,,Shuo 2,,,DUMMY
+A0384,S0434,G0532,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,74.5,79.0,81.5,75.0,78.0,74.5,77.2,,Shuo 3,,,DUMMY
+A0385,S0099,G0533,nilai_akhir_kelas,Shuo 4,T04,2026-09-04,80.0,77.5,92.0,83.5,81.5,75.0,82.3,,Shuo 5,,,DUMMY
+A0386,S0017,G0534,nilai_akhir_kelas,Shuo 3,T02,2026-09-04,51.5,60.5,36.0,52.5,45.0,56.5,50.2,,Shuo 3,,,DUMMY
+A0387,S0306,G0537,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,73.0,72.5,76.0,75.5,86.5,84.5,76.5,,Shuo 2,,,DUMMY
+A0388,S0188,G0539,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,66.0,67.5,70.0,79.5,57.5,74.5,69.8,,Shuo 2,,,DUMMY
+A0389,S0166,G0540,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,61.5,71.0,61.0,65.0,68.0,63.0,64.8,,Shuo 2,,,DUMMY
+A0390,S0249,G0541,nilai_akhir_kelas,Shuo 3,T04,2026-09-04,83.0,80.5,90.0,78.5,98.0,85.0,84.7,,Shuo 4,,,DUMMY
+A0391,S0437,G0544,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,66.5,55.5,67.5,73.0,65.5,59.0,65.0,,Shuo 2,,,DUMMY
+A0392,S0441,G0548,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,83.5,79.0,69.5,72.0,76.0,70.0,75.4,,Shuo 3,,,DUMMY
+A0393,S0442,G0549,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,75.0,73.5,83.5,76.0,63.0,71.5,75.1,,Shuo 1,,,DUMMY
+A0394,S0444,G0551,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,62.5,61.0,56.5,68.5,69.0,57.5,62.4,,Shuo 2,,,DUMMY
+A0395,S0445,G0552,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,76.0,75.0,90.0,84.0,81.5,76.5,80.8,,Shuo 2,,,DUMMY
+A0396,S0451,G0558,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,80.5,74.5,75.5,84.5,86.0,72.5,78.8,,Shuo 2,,,DUMMY
+A0397,S0052,G0560,nilai_akhir_kelas,Shuo 3,T04,2026-09-04,86.0,89.0,85.5,88.5,83.5,85.0,86.6,,Shuo 4,,,DUMMY
+A0398,S0088,G0561,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,86.5,89.0,87.0,89.5,94.0,92.5,89.1,,Shuo 3,,,DUMMY
+A0399,S0038,G0562,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,81.5,81.0,93.5,77.5,82.5,80.5,83.0,,Shuo 3,,,DUMMY
+A0400,S0083,G0563,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,83.5,80.0,79.5,69.0,81.5,85.0,79.1,,Shuo 3,,,DUMMY
+A0401,S0304,G0564,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,84.5,80.0,71.0,73.5,73.5,76.0,76.8,,Shuo 3,,,DUMMY
+A0402,S0211,G0566,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,70.0,55.0,56.0,67.0,59.5,52.5,60.8,,Shuo 2,,,DUMMY
+A0403,S0276,G0567,nilai_akhir_kelas,Shuo 4,T02,2026-09-04,84.0,86.5,100.0,100.0,100.0,100.0,94.1,,Shuo 5,,,DUMMY
+A0404,S0247,G0571,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,64.5,59.0,60.5,59.0,59.5,54.0,60.0,,Shuo 2,,,DUMMY
+A0405,S0452,G0572,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,87.5,73.5,86.0,89.5,82.0,80.5,83.6,,Shuo 3,,,DUMMY
+A0406,S0453,G0573,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,80.0,72.0,62.5,87.0,84.0,81.5,76.9,,Shuo 2,,,DUMMY
+A0407,S0455,G0575,nilai_akhir_kelas,Shuo 4,T05,2026-09-04,96.5,100.0,85.5,100.0,80.0,94.5,93.9,,Shuo 4,,,DUMMY
+A0408,S0459,G0579,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,41.5,36.0,33.5,44.0,31.0,47.0,38.8,,Shuo 1,,,DUMMY
+A0409,S0462,G0582,nilai_akhir_kelas,Shuo 1,T04,2026-09-04,92.0,79.5,79.5,76.0,76.0,82.5,81.2,,Shuo 2,,,DUMMY
+A0410,S0463,G0583,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,71.0,67.5,76.5,71.5,68.0,68.0,70.9,,Shuo 3,,,DUMMY
+A0411,S0465,G0585,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,60.0,80.0,68.5,74.5,66.0,75.5,70.8,,Shuo 2,,,DUMMY
+A0412,S0468,G0588,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,53.5,59.5,52.5,68.5,67.0,50.0,58.5,,Shuo 2,,,DUMMY
+A0413,S0114,G0593,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,78.0,81.5,63.5,68.0,76.0,68.0,72.6,,Shuo 3,,,DUMMY
+A0414,S0182,G0594,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,83.0,82.0,83.0,83.5,70.0,74.5,80.8,,Shuo 3,,,DUMMY
+A0415,S0212,G0596,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,99.5,89.5,80.5,85.5,69.5,68.5,84.8,,Shuo 2,,,DUMMY
+A0416,S0214,G0598,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,94.0,84.5,83.5,98.5,85.5,77.0,88.4,,Shuo 3,,,DUMMY
+A0417,S0473,G0600,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,76.0,69.5,65.0,61.5,71.0,66.0,68.1,,Shuo 2,,,DUMMY
+A0418,S0474,G0601,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,76.0,80.0,53.5,80.0,73.5,60.5,71.3,,Shuo 1,,,DUMMY
+A0419,S0475,G0602,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,60.5,63.5,69.5,63.5,71.5,74.5,66.0,,Shuo 3,,,DUMMY
+A0420,S0476,G0603,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,67.5,63.5,73.0,70.5,69.0,70.5,68.9,,Shuo 2,,,DUMMY
+A0421,S0479,G0606,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,70.0,72.0,70.5,59.0,51.5,60.5,65.5,,Shuo 3,,,DUMMY
+A0422,S0482,G0609,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,58.5,58.0,61.5,62.5,72.5,60.5,61.4,,Shuo 3,,,DUMMY
+A0423,S0485,G0612,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,81.0,68.5,63.0,70.5,84.5,63.0,71.4,,Shuo 1,,,DUMMY
+A0424,S0489,G0616,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,63.5,57.0,68.5,59.5,69.5,68.0,63.4,,Shuo 2,,,DUMMY
+A0425,S0492,G0619,nilai_akhir_kelas,Shuo 3,T02,2026-09-04,60.5,75.5,67.0,68.0,77.0,63.5,68.2,,Shuo 3,,,DUMMY
+A0426,S0493,G0620,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,76.5,69.0,62.5,60.5,72.5,66.0,67.6,,Shuo 3,,,DUMMY
+A0427,S0495,G0622,nilai_akhir_kelas,Shuo 2,T02,2026-09-04,64.0,53.0,67.0,57.5,55.0,64.5,60.3,,Shuo 3,,,DUMMY
+A0428,S0018,G0623,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,69.5,63.0,61.5,68.5,78.0,58.0,66.1,,Shuo 3,,,DUMMY
+A0429,S0222,G0628,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,91.0,67.5,92.0,77.5,77.5,79.0,81.2,,Shuo 2,,,DUMMY
+A0430,S0176,G0630,nilai_akhir_kelas,Shuo 3,T02,2026-09-04,69.5,64.5,61.5,66.0,65.0,70.5,65.9,,Shuo 3,,,DUMMY
+A0431,S0177,G0631,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,57.0,61.0,58.0,52.0,49.5,64.0,57.0,,Shuo 2,,,DUMMY
+A0432,S0206,G0632,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,79.0,81.0,79.0,77.0,68.0,70.0,77.0,,Shuo 2,,,DUMMY
+A0433,S0162,G0633,nilai_akhir_kelas,Shuo 5,T05,2026-09-04,84.5,84.5,100.0,76.0,96.5,99.0,88.6,,Shuo 5,,,DUMMY
+A0434,S0496,G0634,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,53.5,45.0,45.0,52.5,60.5,56.5,50.9,,Shuo 1,,,DUMMY
+A0435,S0497,G0635,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,77.5,61.0,78.0,65.5,83.5,64.0,71.2,,Shuo 3,,,DUMMY
+A0436,S0500,G0638,nilai_akhir_kelas,Shuo 2,T05,2026-09-04,62.0,53.0,62.5,56.5,53.5,47.5,56.9,,Shuo 2,,,DUMMY
+A0437,S0501,G0639,nilai_akhir_kelas,Shuo 1,T05,2026-09-04,74.0,69.0,66.0,83.5,67.5,79.5,73.2,,Shuo 2,,,DUMMY
+A0438,S0502,G0640,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,60.0,83.0,68.5,77.0,70.0,89.0,73.6,,Shuo 2,,,DUMMY
+A0439,S0504,G0642,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,76.0,78.5,82.0,75.0,79.5,76.0,77.8,,Shuo 3,,,DUMMY
+A0440,S0505,G0643,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,61.0,73.5,66.5,64.0,66.0,62.0,65.8,,Shuo 2,,,DUMMY
+A0441,S0506,G0644,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,68.0,62.5,83.5,64.0,76.0,66.5,69.8,,Shuo 2,,,DUMMY
+A0442,S0507,G0645,nilai_akhir_kelas,Shuo 2,T04,2026-09-04,57.5,45.0,37.0,52.5,49.5,48.5,48.2,,Shuo 2,,,DUMMY
+A0443,S0508,G0646,nilai_akhir_kelas,Shuo 1,T01,2026-09-04,59.0,61.5,64.5,72.5,70.5,76.5,66.2,,Shuo 2,,,DUMMY
+A0444,S0510,G0648,nilai_akhir_kelas,Shuo 4,T02,2026-09-04,76.5,76.0,63.0,76.0,67.5,76.0,72.6,,Shuo 5,,,DUMMY
+A0445,S0511,G0649,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,78.0,72.5,82.5,75.5,70.5,63.5,75.1,,Shuo 2,,,DUMMY
+A0446,S0512,G0650,nilai_akhir_kelas,Shuo 1,T02,2026-09-04,64.0,68.0,64.5,67.0,61.5,71.0,66.0,,Shuo 2,,,DUMMY
+A0447,S0513,G0651,nilai_akhir_kelas,Shuo 2,T01,2026-09-04,63.5,69.0,79.5,71.0,68.0,68.0,70.2,,Shuo 3,,,DUMMY
+A0448,S0547,G0705,pretest_wawancara,Shuo 3,T05,2026-09-04,86.5,92.5,100.0,89.5,79.5,90.0,90.6,,Shuo 3,,,DUMMY
+A0449,S0554,G0715,pretest_wawancara,Shuo 3,T05,2026-09-05,86.5,88.5,76.5,85.0,88.5,77.0,83.8,,Shuo 3,,,DUMMY
+A0450,S0563,G0733,pretest_wawancara,Shuo 3,T04,2026-09-05,70.0,68.5,68.0,52.5,45.5,72.0,63.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0451,S0567,G0737,pretest_wawancara,Shuo 3,T01,2026-09-05,66.0,50.0,57.0,45.5,53.5,50.5,54.1,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0452,S0568,G0743,pretest_wawancara,Shuo 4,T01,2026-09-05,87.5,98.0,74.0,88.5,90.5,94.5,88.1,,Shuo 4,,,DUMMY
+A0453,S0559,G0727,pretest_wawancara,Shuo 3,T01,2026-09-06,97.0,96.5,88.0,82.5,96.0,73.0,89.7,,Shuo 3,,,DUMMY
+A0454,S0580,G0757,pretest_wawancara,Shuo 4,T04,2026-09-06,80.5,74.5,77.0,81.5,75.5,78.5,78.1,,Shuo 4,,,DUMMY
+A0455,S0570,G0745,pretest_wawancara,Shuo 4,T01,2026-09-09,91.0,88.0,98.5,97.0,98.0,92.0,93.9,,Shuo 4,,,DUMMY
+A0456,S0587,G0772,pretest_wawancara,Shuo 3,T05,2026-09-09,43.0,60.0,42.0,42.5,53.0,47.0,47.5,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0457,S0607,G0805,pretest_wawancara,Shuo 3,T05,2026-09-09,81.5,66.5,87.5,82.0,72.0,86.0,79.3,,Shuo 3,,,DUMMY
+A0458,S0597,G0790,pretest_wawancara,Shuo 4,T01,2026-09-10,48.0,44.5,43.0,39.5,36.0,54.0,44.0,,Shuo 1,Diturunkan: belum cukup lancar,,DUMMY
+A0459,S0613,G0811,pretest_wawancara,Shuo 3,T05,2026-09-10,62.5,65.0,66.5,78.5,71.0,69.5,68.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0460,S0626,G0832,pretest_wawancara,Shuo 3,T01,2026-09-10,78.0,67.0,60.5,57.5,67.0,70.5,66.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0461,S0630,G0836,pretest_wawancara,Shuo 4,T04,2026-09-11,79.5,72.5,73.0,76.0,74.5,85.0,76.2,,Shuo 4,,,DUMMY
+A0462,S0637,G0853,pretest_wawancara,Shuo 4,T05,2026-09-11,62.5,57.5,68.0,63.5,70.0,61.5,63.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0463,S0623,G0829,pretest_wawancara,Shuo 3,T04,2026-09-12,54.0,53.0,50.5,46.0,52.0,63.0,52.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0464,S0634,G0840,pretest_wawancara,Shuo 4,T04,2026-09-12,79.5,84.5,74.5,87.0,86.5,90.5,82.8,,Shuo 4,,,DUMMY
+A0465,S0614,G0812,pretest_wawancara,Shuo 4,T05,2026-09-13,56.5,66.0,68.0,66.0,72.0,73.5,65.9,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0466,S0621,G0827,pretest_wawancara,Shuo 5,T05,2026-09-13,73.5,66.0,71.5,70.0,72.5,79.5,71.4,,Shuo 5,,,DUMMY
+A0467,S0635,G0851,pretest_wawancara,Shuo 3,T01,2026-09-15,56.0,58.0,68.5,55.0,49.5,60.0,58.5,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0468,S0654,G0881,pretest_wawancara,Shuo 3,T01,2026-09-15,81.5,68.5,88.5,83.5,85.5,80.5,81.0,,Shuo 3,,,DUMMY
+A0469,S0686,G0924,pretest_wawancara,Shuo 3,T05,2026-09-15,58.5,54.5,69.0,74.0,62.5,68.0,64.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0470,S0659,G0886,pretest_wawancara,Shuo 3,T04,2026-09-16,83.5,92.5,100.0,96.5,87.5,97.0,93.0,,Shuo 3,,,DUMMY
+A0471,S0705,G0962,pretest_wawancara,Shuo 3,T01,2026-09-26,68.5,69.0,61.0,79.5,67.5,63.0,68.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0472,S0707,G0964,pretest_wawancara,Shuo 4,T05,2026-09-26,68.5,75.5,76.0,73.0,86.5,84.5,75.7,,Shuo 4,,,DUMMY
+A0473,S0712,G0972,pretest_wawancara,Shuo 3,T05,2026-09-28,82.0,65.0,76.5,75.5,71.0,67.5,73.6,,Shuo 3,,,DUMMY
+A0474,S0699,G0953,pretest_wawancara,Shuo 4,T01,2026-09-29,81.0,65.5,65.5,78.5,79.0,64.5,72.5,,Shuo 4,,,DUMMY
+A0475,S0704,G0961,pretest_wawancara,Shuo 3,T05,2026-09-29,57.0,68.5,75.5,71.0,72.5,64.0,68.1,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0476,S0728,G0994,pretest_wawancara,Shuo 3,T04,2026-10-01,48.0,67.5,53.0,44.5,71.0,56.5,55.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0477,S0716,G0977,pretest_wawancara,Shuo 3,T04,2026-10-02,62.5,67.5,69.5,65.0,55.5,58.0,64.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0478,S0731,G0997,pretest_wawancara,Shuo 4,T04,2026-10-02,81.0,73.0,80.5,79.0,91.5,92.0,81.1,,Shuo 4,,,DUMMY
+A0479,S0732,G0998,pretest_wawancara,Shuo 3,T04,2026-10-02,70.0,61.5,58.0,73.5,59.5,70.0,65.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0480,S0723,G0986,pretest_wawancara,Shuo 3,T05,2026-10-03,67.5,58.5,53.5,72.5,65.0,62.5,63.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0481,S0733,G1001,pretest_wawancara,Shuo 5,T01,2026-10-03,76.0,66.0,77.0,72.0,64.0,53.0,69.9,,Shuo 3,Diturunkan: belum cukup lancar,,DUMMY
+A0482,S0735,G1003,pretest_wawancara,Shuo 4,T04,2026-10-04,79.0,73.0,85.0,79.0,73.5,85.0,79.0,,Shuo 4,,,DUMMY
+A0483,S0739,G1011,pretest_wawancara,Shuo 3,T05,2026-10-05,43.0,43.0,33.0,45.5,50.0,45.5,42.4,,Shuo 1,Diturunkan: belum cukup lancar,,DUMMY
+A0484,S0742,G1022,pretest_wawancara,Shuo 4,T04,2026-10-05,86.0,80.5,81.0,81.0,91.0,80.5,82.8,,Shuo 4,,,DUMMY
+A0485,S0750,G1041,pretest_wawancara,Shuo 4,T01,2026-10-06,56.0,49.5,69.5,61.5,66.5,63.0,60.2,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0486,S0765,G1074,pretest_wawancara,Shuo 4,T04,2026-10-08,59.5,63.0,65.0,50.5,71.5,63.5,61.1,,Shuo 3,Diturunkan: belum cukup lancar,,DUMMY
+A0487,S0775,G1084,pretest_wawancara,Shuo 3,T01,2026-10-08,57.5,55.0,51.0,63.5,68.0,73.5,59.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0488,S0517,G0655,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,77.0,79.5,76.5,77.0,68.0,86.0,77.4,,Shuo 2,,,DUMMY
+A0489,S0518,G0657,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,79.0,58.0,61.5,60.0,79.5,65.5,66.2,,Shuo 2,,,DUMMY
+A0490,S0519,G0658,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,70.0,78.5,72.5,81.5,87.5,66.0,75.8,,Shuo 2,,,DUMMY
+A0491,S0520,G0659,nilai_akhir_kelas,Shuo 4,T02,2026-10-09,96.0,84.5,96.0,100.0,91.5,85.0,93.0,,Shuo 5,,,DUMMY
+A0492,S0417,G0660,nilai_akhir_kelas,Shuo 3,T02,2026-10-09,84.5,85.5,86.0,84.0,78.0,77.5,83.6,,Shuo 4,,,DUMMY
+A0493,S0462,G0661,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,93.5,85.5,88.0,78.0,72.5,77.0,84.0,,Shuo 3,,,DUMMY
+A0494,S0247,G0662,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,72.5,68.0,73.5,82.0,83.5,80.0,75.6,,Shuo 3,,,DUMMY
+A0495,S0223,G0664,nilai_akhir_kelas,Shuo 5,T02,2026-10-09,87.5,76.5,94.0,79.0,92.0,93.0,85.9,,Shuo 5,,,DUMMY
+A0496,S0522,G0665,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,60.5,52.5,63.0,59.5,40.0,61.0,57.2,,Shuo 1,,,DUMMY
+A0497,S0524,G0667,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,74.5,62.5,73.5,78.0,79.5,76.5,73.3,,Shuo 2,,,DUMMY
+A0498,S0527,G0670,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,68.5,75.5,68.5,62.5,69.5,73.5,69.3,,Shuo 2,,,DUMMY
+A0499,S0434,G0672,nilai_akhir_kelas,Shuo 3,T04,2026-10-09,82.5,89.0,91.0,86.0,93.0,74.0,86.4,,Shuo 4,,,DUMMY
+A0500,S0211,G0674,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,98.0,88.5,100.0,100.0,84.0,88.0,94.5,,Shuo 3,,,DUMMY
+A0501,S0442,G0675,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,63.5,62.0,70.0,58.0,58.5,53.5,61.9,,Shuo 2,,,DUMMY
+A0502,S0492,G0676,nilai_akhir_kelas,Shuo 3,T05,2026-10-09,81.0,89.5,89.0,88.0,75.5,73.0,84.4,,Shuo 4,,,DUMMY
+A0503,S0529,G0678,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,82.5,84.0,76.5,59.0,75.5,77.0,75.6,,Shuo 2,,,DUMMY
+A0504,S0530,G0679,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,59.5,51.5,62.0,62.5,73.5,60.5,60.5,,Shuo 3,,,DUMMY
+A0505,S0415,G0681,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,76.5,75.5,66.0,82.0,72.0,85.5,75.8,,Shuo 3,,,DUMMY
+A0506,S0325,G0682,nilai_akhir_kelas,Shuo 3,T01,2026-10-09,78.5,92.5,89.0,94.0,92.5,85.0,88.6,,Shuo 4,,,DUMMY
+A0507,S0349,G0687,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,72.0,52.0,56.5,62.5,63.5,50.5,60.0,,Shuo 3,,,DUMMY
+A0508,S0533,G0688,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,80.0,74.0,82.0,72.0,84.5,74.0,77.4,,Shuo 2,,,DUMMY
+A0509,S0536,G0694,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,64.5,63.0,54.0,66.0,68.5,59.5,62.3,,Shuo 2,,,DUMMY
+A0510,S0537,G0695,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,74.5,71.0,86.5,67.5,68.5,66.0,73.4,,Shuo 2,,,DUMMY
+A0511,S0538,G0696,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,56.5,62.0,63.5,59.0,51.0,76.0,60.9,,Shuo 2,,,DUMMY
+A0512,S0539,G0697,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,46.5,41.5,49.0,42.0,52.0,54.5,46.5,,Shuo 1,,,DUMMY
+A0513,S0541,G0699,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,65.5,65.5,70.5,71.5,70.5,69.5,68.6,,Shuo 3,,,DUMMY
+A0514,S0542,G0700,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,63.5,56.5,68.5,49.5,66.5,61.0,60.4,,Shuo 2,,,DUMMY
+A0515,S0543,G0701,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,61.5,58.5,59.0,66.0,53.5,60.0,60.4,,Shuo 3,,,DUMMY
+A0516,S0544,G0702,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,80.0,83.0,83.0,79.0,86.5,84.5,82.1,,Shuo 2,,,DUMMY
+A0517,S0545,G0703,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,82.0,59.5,62.0,80.0,83.5,58.0,70.8,,Shuo 2,,,DUMMY
+A0518,S0547,G0705,nilai_akhir_kelas,Shuo 3,T04,2026-10-09,82.5,82.0,89.5,77.5,86.0,86.0,83.5,,Shuo 4,,,DUMMY
+A0519,S0548,G0706,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,61.0,85.5,75.0,68.5,58.0,59.5,69.8,,Shuo 2,,,DUMMY
+A0520,S0357,G0707,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,84.0,73.0,71.5,64.0,62.0,74.5,72.2,,Shuo 2,,,DUMMY
+A0521,S0413,G0708,nilai_akhir_kelas,Shuo 3,T02,2026-10-09,100.0,87.5,96.0,92.5,85.5,90.5,92.8,,Shuo 4,,,DUMMY
+A0522,S0513,G0709,nilai_akhir_kelas,Shuo 3,T04,2026-10-09,78.0,68.0,64.0,85.0,73.5,93.5,75.7,,Shuo 4,,,DUMMY
+A0523,S0549,G0710,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,64.0,57.0,56.5,48.5,60.0,51.5,56.4,,Shuo 1,,,DUMMY
+A0524,S0551,G0712,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,88.5,94.0,85.5,83.5,88.0,94.0,88.5,,Shuo 3,,,DUMMY
+A0525,S0553,G0714,nilai_akhir_kelas,Shuo 4,T05,2026-10-09,77.5,58.5,79.5,84.5,81.0,77.5,75.8,,Shuo 4,,,DUMMY
+A0526,S0554,G0715,nilai_akhir_kelas,Shuo 3,T05,2026-10-09,87.5,100.0,89.5,82.0,92.0,92.5,90.3,,Shuo 4,,,DUMMY
+A0527,S0384,G0716,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,85.0,87.5,84.0,75.5,77.0,79.0,82.0,,Shuo 2,,,DUMMY
+A0528,S0556,G0720,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,50.0,70.5,52.5,63.0,63.5,61.0,59.6,,Shuo 1,,,DUMMY
+A0529,S0340,G0723,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,59.0,56.0,53.5,47.5,59.0,50.5,54.2,,Shuo 2,,,DUMMY
+A0530,S0369,G0724,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,67.5,60.5,61.0,65.0,68.5,59.5,63.6,,Shuo 3,,,DUMMY
+A0531,S0559,G0727,nilai_akhir_kelas,Shuo 3,T05,2026-10-09,76.5,94.0,89.5,84.5,93.5,84.0,86.6,,Shuo 4,,,DUMMY
+A0532,S0561,G0729,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,58.0,64.5,65.0,76.5,69.0,81.5,67.8,,Shuo 3,,,DUMMY
+A0533,S0482,G0731,nilai_akhir_kelas,Shuo 3,T05,2026-10-09,75.5,95.5,68.0,86.0,84.5,86.0,82.0,,Shuo 4,,,DUMMY
+A0534,S0563,G0733,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,82.0,60.5,76.5,69.5,74.0,53.0,70.4,,Shuo 3,,,DUMMY
+A0535,S0188,G0739,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,58.5,59.5,52.5,59.5,63.0,48.5,57.2,,Shuo 2,,,DUMMY
+A0536,S0568,G0743,nilai_akhir_kelas,Shuo 4,T01,2026-10-09,94.0,92.5,86.0,71.0,84.0,84.5,85.6,,Shuo 5,,,DUMMY
+A0537,S0569,G0744,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,65.5,78.0,73.0,62.5,71.5,74.0,70.4,,Shuo 3,,,DUMMY
+A0538,S0570,G0745,nilai_akhir_kelas,Shuo 4,T02,2026-10-09,85.5,79.0,85.5,93.0,93.5,90.0,87.0,,Shuo 5,,,DUMMY
+A0539,S0571,G0746,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,80.5,80.0,79.0,79.5,70.5,73.5,78.2,,Shuo 2,,,DUMMY
+A0540,S0572,G0747,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,89.5,86.5,89.5,82.5,93.5,91.0,88.0,,Shuo 3,,,DUMMY
+A0541,S0573,G0748,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,90.5,74.5,75.5,78.0,68.5,71.5,77.7,,Shuo 2,,,DUMMY
+A0542,S0574,G0749,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,80.5,88.0,94.0,72.5,85.5,84.0,84.0,,Shuo 3,,,DUMMY
+A0543,S0452,G0750,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,82.0,80.5,94.5,87.5,,91.5,,,Shuo 3,,skor_di_luar_rentang,DUMMY
+A0544,S0206,G0762,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,84.0,87.0,79.0,69.0,84.5,81.0,80.4,,Shuo 3,,,DUMMY
+A0545,S0582,G0767,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,75.5,92.0,81.0,77.0,77.5,86.5,81.5,,Shuo 3,,,DUMMY
+A0546,S0584,G0769,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,76.5,62.5,69.5,62.0,85.0,83.5,71.0,,Shuo 2,,,DUMMY
+A0547,S0585,G0770,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,83.0,77.0,72.0,77.5,59.5,88.0,76.6,,Shuo 3,,,DUMMY
+A0548,S0586,G0771,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,46.0,53.0,59.0,69.5,62.5,66.0,58.4,,Shuo 1,,,DUMMY
+A0549,S0587,G0772,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,88.5,77.5,81.5,72.5,71.0,90.0,80.1,,Shuo 3,,,DUMMY
+A0550,S0588,G0773,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,57.0,57.5,70.5,56.5,64.5,84.0,63.2,,Shuo 2,,,DUMMY
+A0551,S0293,G0776,nilai_akhir_kelas,Shuo 3,T02,2026-10-09,82.0,93.5,94.0,80.5,76.5,93.0,87.0,,Shuo 4,,,DUMMY
+A0552,S0222,G0777,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,51.5,65.0,75.0,55.0,63.0,53.5,61.0,,Shuo 3,,,DUMMY
+A0553,S0455,G0778,nilai_akhir_kelas,Shuo 4,T02,2026-10-09,93.5,92.0,88.5,94.5,100.0,100.0,93.7,,Shuo 5,,,DUMMY
+A0554,S0328,G0781,nilai_akhir_kelas,Shuo 3,T02,2026-10-09,88.5,88.0,100.0,99.5,100.0,85.5,93.8,,Shuo 4,,,DUMMY
+A0555,S0405,G0782,nilai_akhir_kelas,Shuo 3,T05,2026-10-09,71.5,67.5,90.5,73.0,79.0,64.5,74.9,,Shuo 4,,,DUMMY
+A0556,S0406,G0783,nilai_akhir_kelas,Shuo 3,T05,2026-10-09,99.0,91.0,81.5,77.5,91.5,98.0,88.8,,Shuo 4,,,DUMMY
+A0557,S0592,G0785,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,61.5,70.0,75.5,78.0,74.5,80.0,72.4,,Shuo 3,,,DUMMY
+A0558,S0593,G0786,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,72.5,60.5,56.5,67.0,62.5,69.5,64.5,,Shuo 3,,,DUMMY
+A0559,S0595,G0788,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,78.5,88.0,90.5,93.5,84.5,82.5,86.8,,Shuo 3,,,DUMMY
+A0560,S0597,G0790,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,93.5,80.0,100.0,91.0,80.0,86.5,89.6,,Shuo 2,,,DUMMY
+A0561,S0598,G0791,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,72.5,57.5,69.0,65.0,74.0,68.0,67.0,,Shuo 3,,,DUMMY
+A0562,S0599,G0792,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,95.0,78.5,69.0,84.0,72.0,75.0,80.0,,Shuo 2,,,DUMMY
+A0563,S0601,G0794,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,69.5,60.0,61.0,65.0,55.5,67.0,63.4,,Shuo 3,,,DUMMY
+A0564,S0603,G0796,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,72.5,64.5,63.5,58.5,56.5,60.5,63.5,,Shuo 3,,,DUMMY
+A0565,S0465,G0801,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,59.5,54.5,74.5,69.0,66.5,68.0,65.0,,Shuo 3,,,DUMMY
+A0566,S0606,G0804,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,92.0,75.5,78.5,87.0,81.5,87.5,83.5,,Shuo 3,,,DUMMY
+A0567,S0607,G0805,nilai_akhir_kelas,Shuo 3,T01,2026-10-09,96.0,93.5,84.5,92.5,95.0,83.5,91.2,,Shuo 4,,,DUMMY
+A0568,S0609,G0807,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,61.0,53.0,77.5,63.0,66.5,55.5,63.1,,Shuo 2,,,DUMMY
+A0569,S0613,G0811,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,74.0,64.5,62.5,69.0,66.5,76.0,68.2,,Shuo 3,,,DUMMY
+A0570,S0614,G0812,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,72.0,74.5,70.0,73.5,83.5,80.5,74.4,,Shuo 3,,,DUMMY
+A0571,S0496,G0817,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,63.0,75.5,74.5,76.5,83.0,65.0,72.7,,Shuo 2,,,DUMMY
+A0572,S0324,G0818,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,53.0,63.5,60.5,58.0,65.5,59.5,59.5,,Shuo 1,,,DUMMY
+A0573,S0424,G0819,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,83.5,80.5,92.5,77.0,79.0,71.5,81.8,,Shuo 3,,,DUMMY
+A0574,S0618,G0824,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,61.0,73.0,73.0,77.5,89.0,70.0,72.8,,Shuo 3,,,DUMMY
+A0575,S0621,G0827,nilai_akhir_kelas,Shuo 5,T04,2026-10-09,86.0,85.5,80.5,85.5,100.0,90.5,86.6,,Shuo 5,,,DUMMY
+A0576,S0622,G0828,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,83.5,76.5,78.0,55.5,67.0,63.5,71.8,,Shuo 3,,,DUMMY
+A0577,S0623,G0829,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,93.0,92.0,88.0,87.5,87.0,82.5,89.0,,Shuo 3,,,DUMMY
+A0578,S0625,G0831,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,54.0,61.5,51.0,55.5,56.0,50.0,55.0,,Shuo 2,,,DUMMY
+A0579,S0626,G0832,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,98.0,84.0,87.0,77.0,90.0,91.5,87.4,,Shuo 3,,,DUMMY
+A0580,S0628,G0834,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,62.5,66.5,62.0,72.5,70.0,65.0,66.2,,Shuo 2,,,DUMMY
+A0581,S0630,G0836,nilai_akhir_kelas,Shuo 4,T01,2026-10-09,64.5,69.0,67.0,67.0,77.5,84.5,69.7,,Shuo 4,,,DUMMY
+A0582,S0631,G0837,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,77.0,81.5,86.0,75.0,60.5,67.5,76.7,,Shuo 2,,,DUMMY
+A0583,S0632,G0838,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,74.5,77.0,76.5,71.0,76.5,81.5,75.6,,Shuo 2,,,DUMMY
+A0584,S0633,G0839,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,70.5,63.5,66.5,57.5,55.5,84.0,65.6,,Shuo 3,,,DUMMY
+A0585,S0634,G0840,nilai_akhir_kelas,Shuo 4,T02,2026-10-09,89.5,83.0,100.0,91.5,88.5,100.0,91.6,,Shuo 5,,,DUMMY
+A0586,S0441,G0843,nilai_akhir_kelas,Shuo 4,T04,2026-10-09,98.5,92.0,98.5,81.5,75.0,85.5,90.2,,Shuo 5,,,DUMMY
+A0587,S0354,G0844,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,74.5,56.0,76.0,73.0,74.0,68.5,70.2,,Shuo 3,,,DUMMY
+A0588,S0431,G0848,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,77.0,64.5,71.5,72.0,68.5,72.5,71.1,,Shuo 3,,,DUMMY
+A0589,S0635,G0851,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,86.0,85.0,87.5,60.5,91.0,82.0,81.1,,Shuo 3,,,DUMMY
+A0590,S0636,G0852,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,58.0,30.5,55.0,43.5,53.0,51.5,47.8,,Shuo 1,,,DUMMY
+A0591,S0637,G0853,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,70.5,83.5,84.5,82.5,83.5,86.5,81.2,,Shuo 3,,,DUMMY
+A0592,S0638,G0854,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,65.5,60.5,71.5,74.0,68.5,63.0,67.4,,Shuo 2,,,DUMMY
+A0593,S0640,G0856,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,60.0,62.0,64.0,63.0,57.5,56.5,61.2,,Shuo 3,,,DUMMY
+A0594,S0641,G0857,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,68.5,71.5,74.0,59.5,67.5,66.0,68.0,,Shuo 3,,,DUMMY
+A0595,S0644,G0860,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,71.5,68.5,65.0,77.5,71.0,63.0,69.9,,Shuo 2,,,DUMMY
+A0596,S0648,G0864,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,86.5,68.0,69.5,93.5,86.0,70.5,79.1,,Shuo 3,,,DUMMY
+A0597,S0649,G0865,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,81.5,90.0,78.0,84.0,76.0,84.0,82.7,,Shuo 3,,,DUMMY
+A0598,S0204,G0869,nilai_akhir_kelas,Shuo 3,T04,2026-10-09,71.5,84.5,77.0,89.0,89.0,75.5,80.9,,Shuo 4,,,DUMMY
+A0599,S0249,G0870,nilai_akhir_kelas,Shuo 4,T05,2026-10-09,85.0,79.5,78.0,81.5,87.0,83.0,81.8,,Shuo 5,,,DUMMY
+A0600,S0398,G0872,nilai_akhir_kelas,Shuo 5,T04,2026-10-09,92.0,85.5,96.0,100.0,84.5,81.0,91.2,,Shuo 5,,,DUMMY
+A0601,S0507,G0876,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,58.5,74.0,77.0,70.0,51.0,68.5,67.8,,Shuo 3,,,DUMMY
+A0602,S0377,G0877,nilai_akhir_kelas,Shuo 2,T05,2026-10-09,80.5,88.0,92.5,67.5,79.0,79.0,81.5,,Shuo 3,,,DUMMY
+A0603,S0451,G0878,nilai_akhir_kelas,Shuo 3,T02,2026-10-09,68.0,95.0,75.0,79.5,68.0,82.5,78.6,,Shuo 4,,,DUMMY
+A0604,S0654,G0881,nilai_akhir_kelas,Shuo 3,T05,2026-10-09,82.0,78.5,87.0,78.0,71.5,71.0,79.4,,Shuo 4,,,DUMMY
+A0605,S0656,G0883,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,57.0,63.5,53.0,42.5,67.5,56.5,55.6,,Shuo 1,,,DUMMY
+A0606,S0657,G0884,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,54.0,54.5,63.0,60.0,79.0,66.0,60.8,,Shuo 2,,,DUMMY
+A0607,S0659,G0886,nilai_akhir_kelas,Shuo 3,T04,2026-10-09,88.5,93.5,87.0,95.0,98.5,89.0,91.6,,Shuo 3,,,DUMMY
+A0608,S0660,G0887,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,59.0,68.5,63.0,69.5,70.5,62.0,65.2,,Shuo 3,,,DUMMY
+A0609,S0661,G0888,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,88.5,73.0,71.0,71.0,76.5,72.0,75.6,,Shuo 2,,,DUMMY
+A0610,S0662,G0889,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,55.0,64.0,62.5,61.0,67.0,56.0,60.8,,Shuo 2,,,DUMMY
+A0611,S0663,G0890,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,72.5,63.0,62.5,63.0,65.5,72.0,66.0,,Shuo 2,,,DUMMY
+A0612,S0664,G0891,nilai_akhir_kelas,Shuo 2,T02,2026-10-09,85.5,83.0,81.5,89.0,79.5,81.5,83.9,,Shuo 3,,,DUMMY
+A0613,S0669,G0896,nilai_akhir_kelas,Shuo 1,T05,2026-10-09,60.0,62.5,61.0,64.0,56.0,49.0,60.0,,Shuo 2,,,DUMMY
+A0614,S0670,G0897,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,66.0,65.0,81.0,73.0,75.0,71.0,71.6,,Shuo 3,,,DUMMY
+A0615,S0052,G0898,nilai_akhir_kelas,Shuo 4,T02,2026-10-09,97.5,92.5,96.5,96.5,96.5,97.0,96.0,,Shuo 5,,,DUMMY
+A0616,S0114,G0899,nilai_akhir_kelas,Shuo 2,T01,2026-10-09,77.5,85.5,74.0,76.5,77.5,75.5,78.0,,Shuo 3,,,DUMMY
+A0617,S0102,G0900,nilai_akhir_kelas,Shuo 4,T05,2026-10-09,82.5,86.0,89.5,81.0,83.0,90.0,85.1,,Shuo 5,,,DUMMY
+A0618,S0473,G0901,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,73.0,59.0,71.5,75.5,75.5,91.0,72.4,,Shuo 3,,,DUMMY
+A0619,S0323,G0904,nilai_akhir_kelas,Shuo 2,T04,2026-10-09,73.5,85.0,67.5,78.5,78.5,82.5,77.0,,Shuo 3,,,DUMMY
+A0620,S0471,G0907,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,78.0,86.5,91.5,77.0,81.5,93.5,84.1,,Shuo 2,,,DUMMY
+A0621,S0672,G0910,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,61.5,50.5,51.0,65.5,57.0,57.0,57.1,,Shuo 1,,,DUMMY
+A0622,S0675,G0913,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,70.5,59.5,64.5,60.5,49.5,74.0,63.4,,Shuo 2,,,DUMMY
+A0623,S0678,G0916,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,72.5,66.5,77.5,65.5,78.0,79.0,72.1,,Shuo 2,,,DUMMY
+A0624,S0679,G0917,nilai_akhir_kelas,Shuo 1,T04,2026-10-09,64.5,67.0,50.5,68.5,75.0,67.5,64.4,,Shuo 2,,,DUMMY
+A0625,S0682,G0920,nilai_akhir_kelas,Shuo 1,T02,2026-10-09,57.5,53.0,62.5,43.5,53.0,52.0,53.8,,Shuo 2,,,DUMMY
+A0626,S0685,G0923,nilai_akhir_kelas,Shuo 1,T01,2026-10-09,83.5,81.5,82.5,94.5,86.0,98.5,86.8,,Shuo 2,,,DUMMY
+A0627,S0747,G1038,pretest_wawancara,Shuo 3,T01,2026-10-09,80.0,73.5,73.5,84.0,74.5,68.5,76.5,,Shuo 3,,,DUMMY
+A0628,S0767,G1076,pretest_wawancara,Shuo 3,T04,2026-10-09,,78.5,75.0,74.0,73.5,62.0,,,Shuo 2,Diturunkan: belum cukup lancar,skor_hilang,DUMMY
+A0629,S0787,G1098,pretest_wawancara,Shuo 4,T04,2026-10-09,82.5,82.5,80.0,81.0,67.0,93.0,81.2,,Shuo 4,,,DUMMY
+A0630,S0790,G1112,pretest_wawancara,Shuo 4,T04,2026-10-11,98.0,,89.0,100.0,100.0,99.5,,,Shuo 4,,skor_di_luar_rentang,DUMMY
+A0631,S0793,G1115,pretest_wawancara,Shuo 3,T04,2026-10-11,93.0,93.0,95.5,94.0,100.0,97.0,94.8,,Shuo 3,,,DUMMY
+A0632,S0836,G1181,pretest_wawancara,Shuo 4,T05,2026-10-12,100.0,94.0,91.5,92.5,97.0,100.0,95.3,,Shuo 4,,,DUMMY
+A0633,S0809,G1143,pretest_wawancara,Shuo 4,T05,2026-10-13,71.0,68.0,74.5,72.5,76.5,84.5,73.3,,Shuo 3,Diturunkan: belum cukup lancar,,DUMMY
+A0634,S0819,G1164,pretest_wawancara,Shuo 3,T01,2026-10-13,49.0,37.5,58.0,60.0,48.0,42.5,50.0,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0635,S0820,G1165,pretest_wawancara,Shuo 3,T05,2026-10-13,71.0,52.0,65.5,63.5,72.5,73.5,65.0,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0636,S0792,G1114,pretest_wawancara,Shuo 4,T05,2026-10-14,58.5,72.5,62.0,66.0,53.0,58.0,62.9,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0637,S0806,G1140,pretest_wawancara,Shuo 3,T04,2026-10-14,49.0,59.0,50.0,42.5,68.0,61.5,53.0,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0638,S0814,G1148,pretest_wawancara,Shuo 3,T05,2026-10-15,67.5,73.5,67.5,70.5,68.5,71.5,69.8,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0639,S0839,G1184,pretest_wawancara,Shuo 4,T01,2026-10-15,59.0,63.5,51.0,51.0,61.0,58.5,56.9,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0640,S0855,G1204,pretest_wawancara,Shuo 4,T05,2026-10-25,64.0,69.5,66.5,66.0,74.5,64.0,67.1,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0641,S0854,G1203,pretest_wawancara,Shuo 3,T01,2026-10-26,58.0,52.5,47.5,50.5,54.0,54.0,52.5,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0642,S0857,G1212,pretest_wawancara,Shuo 3,T01,2026-10-29,66.0,69.5,80.0,74.5,79.5,71.5,73.1,,Shuo 3,,,DUMMY
+A0643,S0859,G1214,pretest_wawancara,Shuo 3,T01,2026-10-29,69.0,67.0,57.0,62.5,66.0,59.0,63.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0644,S0866,G1223,pretest_wawancara,Shuo 3,T05,2026-10-29,74.5,72.5,67.5,68.5,75.0,77.5,71.8,,Shuo 3,,,DUMMY
+A0645,S0865,G1222,pretest_wawancara,Shuo 3,T04,2026-10-30,81.0,72.0,87.0,71.5,77.5,77.0,77.8,,Shuo 3,,,DUMMY
+A0646,S0868,G1225,pretest_wawancara,Shuo 3,T04,2026-10-30,68.5,80.5,77.0,78.0,71.5,79.0,75.9,,Shuo 3,,,DUMMY
+A0647,S0875,G1237,pretest_wawancara,Shuo 4,T04,2026-11-03,100.0,93.0,89.0,84.5,100.0,89.5,92.3,,Shuo 4,,,DUMMY
+A0648,S0876,G1238,pretest_wawancara,Shuo 4,T01,2026-11-03,95.0,100.0,91.5,100.0,94.5,99.0,96.6,,Shuo 4,,,DUMMY
+A0649,S0887,G1255,pretest_wawancara,Shuo 3,T04,2026-11-03,69.5,66.5,72.5,75.0,70.0,70.5,70.8,,Shuo 3,,,DUMMY
+A0650,S0897,G1270,pretest_wawancara,Shuo 4,T01,2026-11-06,63.5,74.0,74.0,78.0,81.5,70.5,73.1,,Shuo 4,,,DUMMY
+A0651,S0902,G1285,pretest_wawancara,Shuo 3,T05,2026-11-06,92.5,87.5,93.0,69.0,73.5,95.0,85.2,,Shuo 3,,,DUMMY
+A0652,S0909,G1292,pretest_wawancara,Shuo 3,T01,2026-11-06,55.0,56.5,60.5,58.0,51.0,49.5,56.1,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0653,S0913,G1307,pretest_wawancara,Shuo 3,T04,2026-11-06,82.5,72.0,79.5,78.5,81.0,87.5,79.4,,Shuo 3,,,DUMMY
+A0654,S0898,G1271,pretest_wawancara,Shuo 4,T05,2026-11-07,,93.0,81.5,84.0,77.0,73.5,,,Shuo 4,,skor_hilang,DUMMY
+A0655,S0906,G1289,pretest_wawancara,Shuo 4,T01,2026-11-07,46.0,61.5,65.0,63.5,59.5,65.5,59.7,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0656,S0916,G1310,pretest_wawancara,Shuo 3,T05,2026-11-07,94.5,77.5,84.0,78.5,87.5,88.0,84.4,,Shuo 3,,,DUMMY
+A0657,S0945,G1348,pretest_wawancara,Shuo 3,T04,2026-11-07,54.0,64.0,48.0,60.0,42.0,61.5,55.6,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0658,S0919,G1313,pretest_wawancara,Shuo 4,T05,2026-11-08,87.0,79.0,75.5,79.0,87.0,77.5,80.6,,Shuo 4,,,DUMMY
+A0659,S0686,G0924,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,99.0,93.5,99.5,96.0,100.0,87.0,96.3,,Shuo 3,,,DUMMY
+A0660,S0687,G0925,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,72.5,89.0,80.0,90.0,90.5,84.5,83.8,,Shuo 3,,,DUMMY
+A0661,S0679,G0931,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,79.0,73.0,71.5,70.0,73.0,76.5,73.6,,Shuo 3,,,DUMMY
+A0662,S0692,G0932,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,69.5,80.0,64.5,67.5,66.5,83.5,71.3,,Shuo 1,,,DUMMY
+A0663,S0249,G0933,nilai_akhir_kelas,Shuo 5,T05,2026-11-09,97.0,93.0,100.0,92.0,92.0,92.0,94.8,,Shuo 5,,,DUMMY
+A0664,S0657,G0934,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,74.5,65.0,80.5,68.0,79.5,77.5,73.3,,Shuo 3,,,DUMMY
+A0665,S0595,G0935,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,88.5,76.5,100.0,76.0,94.0,100.0,87.6,,Shuo 4,,,DUMMY
+A0666,S0685,G0937,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,70.0,81.5,78.5,85.0,85.5,90.5,80.6,,Shuo 3,,,DUMMY
+A0667,S0604,G0938,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,65.5,69.5,62.5,67.5,66.5,57.0,65.4,,Shuo 2,,,DUMMY
+A0668,S0661,G0939,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,72.0,83.5,93.0,89.0,82.5,98.5,85.6,,Shuo 3,,,DUMMY
+A0669,S0556,G0942,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,61.5,80.0,62.0,75.5,59.5,70.0,68.8,,Shuo 3,,,DUMMY
+A0670,S0664,G0943,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,82.5,91.5,97.5,100.0,91.5,100.0,93.4,,Shuo 3,,,DUMMY
+A0671,S0694,G0944,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,60.5,50.5,66.5,63.5,59.5,60.5,60.2,,Shuo 2,,,DUMMY
+A0672,S0696,G0946,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,63.0,48.5,52.0,33.5,44.0,51.5,49.0,,Shuo 2,,,DUMMY
+A0673,S0384,G0947,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,85.5,75.5,70.0,82.0,90.0,86.5,80.3,,Shuo 3,,,DUMMY
+A0674,S0682,G0948,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,81.5,89.0,80.5,67.0,81.5,84.5,80.2,,Shuo 2,,,DUMMY
+A0675,S0697,G0949,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,85.5,86.5,89.5,90.5,84.0,79.5,86.8,,Shuo 2,,,DUMMY
+A0676,S0102,G0951,nilai_akhir_kelas,Shuo 5,T02,2026-11-09,98.5,94.5,93.0,100.0,91.5,95.0,95.9,,Shuo 5,,,DUMMY
+A0677,S0699,G0953,nilai_akhir_kelas,Shuo 4,T02,2026-11-09,84.5,87.5,83.0,93.5,96.0,76.0,86.9,,Shuo 5,,,DUMMY
+A0678,S0702,G0956,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,55.0,67.5,64.0,69.5,57.5,54.5,62.4,,Shuo 1,,,DUMMY
+A0679,S0431,G0957,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,100.0,98.0,100.0,85.5,79.5,90.0,93.6,,Shuo 4,,,DUMMY
+A0680,S0543,G0958,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,65.0,75.0,70.0,69.0,82.5,73.0,71.4,,Shuo 3,,,DUMMY
+A0681,S0659,G0959,nilai_akhir_kelas,Shuo 3,T04,2026-11-09,91.0,83.0,87.0,80.0,89.5,88.0,86.0,,Shuo 4,,,DUMMY
+A0682,S0704,G0961,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,69.0,64.5,55.0,61.0,76.0,64.0,63.9,,Shuo 3,,,DUMMY
+A0683,S0705,G0962,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,77.5,81.0,87.5,91.0,79.0,79.5,83.3,,Shuo 3,,,DUMMY
+A0684,S0707,G0964,nilai_akhir_kelas,Shuo 4,T04,2026-11-09,86.5,85.5,77.0,96.5,90.5,77.5,85.9,,Shuo 5,,,DUMMY
+A0685,S0357,G0965,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,58.5,68.5,56.5,56.0,71.5,68.0,61.9,,Shuo 3,,,DUMMY
+A0686,S0709,G0967,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,65.5,66.5,62.0,64.5,64.5,61.5,64.3,,Shuo 2,,,DUMMY
+A0687,S0188,G0968,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,71.5,76.5,73.5,70.0,73.0,76.5,73.3,,Shuo 3,,,DUMMY
+A0688,S0636,G0969,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,80.0,71.5,62.0,63.0,68.0,60.5,68.2,,Shuo 2,,,DUMMY
+A0689,S0710,G0970,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,78.0,83.5,68.5,79.0,65.5,78.0,76.1,,Shuo 2,,,DUMMY
+A0690,S0712,G0972,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,86.5,100.0,94.0,90.5,99.5,92.0,93.4,,Shuo 4,,,DUMMY
+A0691,S0713,G0973,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,70.0,65.0,66.5,79.5,59.0,80.5,70.1,,Shuo 3,,,DUMMY
+A0692,S0714,G0974,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,79.5,80.0,84.5,83.5,84.0,84.0,82.3,,Shuo 3,,,DUMMY
+A0693,S0715,G0975,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,74.5,71.5,77.0,73.0,85.5,71.0,74.8,,Shuo 2,,,DUMMY
+A0694,S0716,G0977,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,84.0,84.0,81.5,73.0,74.5,82.0,80.2,,Shuo 3,,,DUMMY
+A0695,S0584,G0981,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,69.5,83.0,85.5,82.0,84.0,67.0,79.1,,Shuo 3,,,DUMMY
+A0696,S0588,G0982,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,72.0,52.0,68.5,79.5,75.5,77.0,69.6,,Shuo 3,,,DUMMY
+A0697,S0720,G0983,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,49.0,48.5,48.0,38.5,66.5,47.0,48.2,,Shuo 2,,,DUMMY
+A0698,S0721,G0984,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,75.0,79.0,57.0,73.0,64.0,89.0,72.1,,Shuo 2,,,DUMMY
+A0699,S0723,G0986,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,80.5,87.5,92.5,88.5,96.0,98.5,89.2,,Shuo 3,,,DUMMY
+A0700,S0724,G0987,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,92.0,79.5,87.0,84.0,79.0,67.5,83.2,,Shuo 2,,,DUMMY
+A0701,S0726,G0989,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,83.5,80.0,73.0,70.5,76.0,76.0,76.6,,Shuo 2,,,DUMMY
+A0702,S0635,G0992,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,75.5,73.0,83.5,84.5,77.5,76.5,78.7,,Shuo 4,,,DUMMY
+A0703,S0727,G0993,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,54.5,61.5,70.0,64.0,45.0,65.0,61.0,,Shuo 2,,,DUMMY
+A0704,S0728,G0994,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,59.0,70.0,58.0,70.0,68.5,72.5,65.5,,Shuo 3,,,DUMMY
+A0705,S0729,G0995,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,55.5,57.5,58.0,67.5,56.0,50.5,58.4,,Shuo 1,,,DUMMY
+A0706,S0730,G0996,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,60.5,52.5,63.0,60.0,63.5,52.5,58.8,,Shuo 2,,,DUMMY
+A0707,S0731,G0997,nilai_akhir_kelas,Shuo 4,T04,2026-11-09,86.0,95.5,76.5,84.5,79.5,94.5,85.9,,Shuo 5,,,DUMMY
+A0708,S0732,G0998,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,88.0,83.0,97.5,79.0,70.5,80.0,84.6,,Shuo 2,,,DUMMY
+A0709,S0733,G1001,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,73.0,70.5,74.0,73.5,76.5,68.0,72.6,,Shuo 4,,,DUMMY
+A0710,S0735,G1003,nilai_akhir_kelas,Shuo 4,T02,2026-11-09,71.0,67.5,67.0,68.5,62.5,71.5,68.2,,Shuo 4,,,DUMMY
+A0711,S0323,G1004,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,99.5,86.0,91.0,83.0,89.5,100.0,90.9,,Shuo 4,,,DUMMY
+A0712,S0548,G1007,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,63.5,68.0,61.5,57.5,63.0,61.0,62.5,,Shuo 3,,,DUMMY
+A0713,S0737,G1009,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,71.0,79.0,72.5,72.0,74.0,78.5,74.1,,Shuo 2,,,DUMMY
+A0714,S0738,G1010,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,66.0,64.5,65.5,56.5,60.5,72.0,63.8,,Shuo 3,,,DUMMY
+A0715,S0739,G1011,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,38.5,67.5,66.0,67.5,67.0,63.5,61.0,,Shuo 2,,,DUMMY
+A0716,S0247,G1013,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,83.0,90.5,90.5,82.5,72.5,85.0,85.1,,Shuo 4,,,DUMMY
+A0717,S0398,G1014,nilai_akhir_kelas,Shuo 5,T04,2026-11-09,80.5,78.0,74.5,86.5,86.5,80.5,80.6,,Shuo 5,,,DUMMY
+A0718,S0424,G1015,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,90.0,71.0,84.5,84.5,88.0,92.5,84.1,,Shuo 4,,,DUMMY
+A0719,S0549,G1016,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,69.0,68.5,70.0,68.0,62.5,76.5,69.0,,Shuo 3,,,DUMMY
+A0720,S0606,G1017,nilai_akhir_kelas,Shuo 3,T05,2026-11-09,81.5,93.5,93.5,88.5,87.5,86.5,88.8,,Shuo 4,,,DUMMY
+A0721,S0623,G1018,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,77.5,90.0,93.0,80.0,90.0,80.5,85.1,,Shuo 4,,,DUMMY
+A0722,S0741,G1021,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,65.5,69.5,59.5,55.5,63.5,68.0,63.2,,Shuo 2,,,DUMMY
+A0723,S0742,G1022,nilai_akhir_kelas,Shuo 4,T02,2026-11-09,96.0,89.0,88.0,87.5,100.0,85.0,90.6,,Shuo 5,,,DUMMY
+A0724,S0743,G1023,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,59.0,53.5,58.5,46.0,61.0,56.5,55.2,,Shuo 2,,,DUMMY
+A0725,S0455,G1025,nilai_akhir_kelas,Shuo 5,T04,2026-11-09,77.5,82.5,86.0,84.0,76.0,84.5,82.0,,Shuo 5,,,DUMMY
+A0726,S0471,G1028,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,100.0,90.5,83.0,79.5,81.5,82.5,87.0,,Shuo 2,,,DUMMY
+A0727,S0417,G1029,nilai_akhir_kelas,Shuo 4,T04,2026-11-09,89.0,90.5,94.0,90.5,94.0,83.5,90.6,,Shuo 5,,,DUMMY
+A0728,S0568,G1030,nilai_akhir_kelas,Shuo 5,T05,2026-11-09,90.0,100.0,90.5,100.0,100.0,99.0,96.0,,Shuo 5,,,DUMMY
+A0729,S0745,G1036,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,70.0,68.5,60.0,70.5,57.0,64.5,66.0,,Shuo 2,,,DUMMY
+A0730,S0746,G1037,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,70.0,72.5,59.0,75.0,72.5,60.5,68.6,,Shuo 3,,,DUMMY
+A0731,S0747,G1038,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,97.5,85.5,97.5,93.5,78.5,94.5,92.1,,Shuo 4,,,DUMMY
+A0732,S0748,G1039,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,60.0,74.0,50.5,67.5,71.0,66.5,64.2,,Shuo 3,,,DUMMY
+A0733,S0750,G1041,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,81.0,82.5,75.5,80.5,97.5,76.0,81.2,,Shuo 3,,,DUMMY
+A0734,S0751,G1042,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,79.5,82.0,87.0,77.0,75.0,79.0,80.5,,Shuo 2,,,DUMMY
+A0735,S0223,G1043,nilai_akhir_kelas,Shuo 5,T05,2026-11-09,100.0,87.5,98.5,100.0,93.5,98.5,96.4,,Shuo 5,,,DUMMY
+A0736,S0536,G1044,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,88.0,72.5,74.5,85.5,76.0,85.0,80.2,,Shuo 3,,,DUMMY
+A0737,S0518,G1045,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,79.5,75.5,81.5,87.0,89.5,94.0,83.1,,Shuo 3,,,DUMMY
+A0738,S0533,G1046,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,69.0,63.5,66.5,64.0,54.5,72.5,65.3,,Shuo 3,,,DUMMY
+A0739,S0753,G1048,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,85.5,78.0,86.0,71.0,91.0,71.0,80.3,,Shuo 3,,,DUMMY
+A0740,S0757,G1052,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,51.5,40.5,60.5,42.5,52.5,56.0,49.8,,Shuo 2,,,DUMMY
+A0741,S0758,G1053,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,56.5,44.5,49.5,43.0,43.5,41.0,47.2,,Shuo 1,,,DUMMY
+A0742,S0760,G1055,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,48.5,52.5,59.0,52.5,49.0,42.5,51.6,,Shuo 1,,,DUMMY
+A0743,S0492,G1057,nilai_akhir_kelas,Shuo 4,T05,2026-11-09,93.0,83.5,99.5,93.5,99.5,83.0,92.2,,Shuo 5,,,DUMMY
+A0744,S0513,G1058,nilai_akhir_kelas,Shuo 4,T04,2026-11-09,100.0,89.5,100.0,100.0,100.0,100.0,97.9,,Shuo 5,,,DUMMY
+A0745,S0632,G1062,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,73.5,80.0,76.5,80.0,70.0,62.0,75.2,,Shuo 3,,,DUMMY
+A0746,S0761,G1063,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,50.0,54.5,53.0,48.5,55.5,60.0,52.8,,Shuo 1,,,DUMMY
+A0747,S0762,G1064,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,57.0,74.5,58.5,63.5,54.0,53.0,61.4,,Shuo 2,,,DUMMY
+A0748,S0763,G1065,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,70.0,79.0,85.5,86.5,74.5,61.5,77.8,,Shuo 3,,,DUMMY
+A0749,S0764,G1066,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,58.5,63.0,65.0,78.0,55.5,58.5,64.3,,Shuo 3,,,DUMMY
+A0750,S0206,G1068,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,82.0,78.5,71.5,75.0,62.0,82.0,75.8,,Shuo 4,,,DUMMY
+A0751,S0406,G1069,nilai_akhir_kelas,Shuo 4,T02,2026-11-09,97.5,93.0,100.0,100.0,83.0,92.0,95.6,,Shuo 5,,,DUMMY
+A0752,S0593,G1070,nilai_akhir_kelas,Shuo 3,T04,2026-11-09,89.0,78.5,75.5,64.0,91.5,77.0,78.3,,Shuo 4,,,DUMMY
+A0753,S0594,G1072,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,87.0,85.0,82.5,100.0,89.0,96.0,89.4,,Shuo 2,,,DUMMY
+A0754,S0765,G1074,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,69.0,76.5,71.0,61.5,91.5,74.0,72.2,,Shuo 4,,,DUMMY
+A0755,S0768,G1077,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,72.0,73.5,72.0,67.0,58.0,68.0,69.5,,Shuo 2,,,DUMMY
+A0756,S0770,G1079,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,78.0,86.5,93.5,96.0,91.0,88.5,88.8,,Shuo 2,,,DUMMY
+A0757,S0771,G1080,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,73.0,61.5,74.5,72.5,62.0,71.5,69.6,,Shuo 2,,,DUMMY
+A0758,S0772,G1081,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,45.5,49.0,58.5,36.0,52.0,58.0,48.8,,Shuo 2,,,DUMMY
+A0759,S0774,G1083,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,67.5,78.0,71.0,68.0,84.5,85.5,73.9,,Shuo 2,,,DUMMY
+A0760,S0775,G1084,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,80.0,81.5,65.0,74.5,67.0,78.5,74.7,,Shuo 3,,,DUMMY
+A0761,S0776,G1085,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,66.0,77.5,67.5,83.0,73.5,70.0,73.2,,Shuo 2,,,DUMMY
+A0762,S0779,G1088,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,77.5,58.0,58.0,77.0,70.0,75.5,68.6,,Shuo 2,,,DUMMY
+A0763,S0204,G1089,nilai_akhir_kelas,Shuo 4,T05,2026-11-09,82.5,77.0,73.5,86.5,83.0,78.5,80.0,,Shuo 5,,,DUMMY
+A0764,S0784,G1095,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,55.0,48.5,61.0,59.0,52.0,63.5,56.3,,Shuo 2,,,DUMMY
+A0765,S0785,G1096,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,79.5,71.0,74.5,70.0,79.5,76.5,74.6,,Shuo 3,,,DUMMY
+A0766,S0787,G1098,nilai_akhir_kelas,Shuo 4,T05,2026-11-09,80.0,72.5,86.5,80.5,91.0,80.5,81.0,,Shuo 5,,,DUMMY
+A0767,S0788,G1099,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,60.0,62.5,62.5,50.0,62.5,58.5,59.1,,Shuo 1,,,DUMMY
+A0768,S0654,G1100,nilai_akhir_kelas,Shuo 4,T02,2026-11-09,74.0,77.0,71.5,66.0,72.5,81.5,73.1,,Shuo 5,,,DUMMY
+A0769,S0675,G1101,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,62.0,53.5,77.5,74.0,72.0,69.5,67.6,,Shuo 3,,,DUMMY
+A0770,S0638,G1102,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,78.5,75.0,83.0,95.0,90.5,81.5,83.5,,Shuo 3,,,DUMMY
+A0771,S0617,G1103,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,79.0,67.5,80.5,74.5,70.0,80.0,75.3,,Shuo 2,,,DUMMY
+A0772,S0607,G1104,nilai_akhir_kelas,Shuo 4,T05,2026-11-09,91.5,78.0,83.5,80.5,80.5,84.5,83.2,,Shuo 5,,,DUMMY
+A0773,S0662,G1107,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,59.0,76.0,72.5,75.5,67.5,62.5,69.6,,Shuo 3,,,DUMMY
+A0774,S0790,G1112,nilai_akhir_kelas,Shuo 4,T01,2026-11-09,92.5,96.5,87.0,96.0,80.0,93.0,91.7,,Shuo 5,,,DUMMY
+A0775,S0792,G1114,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,74.5,86.0,72.5,68.0,75.5,74.0,75.2,,Shuo 3,,,DUMMY
+A0776,S0793,G1115,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,80.0,83.0,82.0,83.0,92.5,81.0,82.9,,Shuo 4,,,DUMMY
+A0777,S0795,G1117,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,69.5,56.5,71.0,69.5,63.5,63.0,66.0,,Shuo 2,,,DUMMY
+A0778,S0797,G1119,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,62.5,62.5,67.5,73.0,81.5,60.0,67.2,,Shuo 2,,,DUMMY
+A0779,S0798,G1120,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,69.5,60.0,42.0,66.5,61.5,59.5,59.7,,Shuo 1,,,DUMMY
+A0780,S0799,G1121,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,72.0,62.0,74.0,71.5,75.0,60.0,69.4,,Shuo 2,,,DUMMY
+A0781,S0800,G1122,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,83.5,67.0,70.5,82.5,74.5,76.5,75.8,,Shuo 1,,,DUMMY
+A0782,S0803,G1125,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,64.0,50.0,67.0,59.5,48.5,70.5,60.0,,Shuo 2,,,DUMMY
+A0783,S0535,G1130,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,77.0,76.0,85.5,84.5,74.0,70.5,79.1,,Shuo 2,,,DUMMY
+A0784,S0641,G1131,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,84.5,81.0,71.0,70.5,83.5,85.0,78.2,,Shuo 4,,,DUMMY
+A0785,S0648,G1136,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,83.0,91.5,90.5,81.0,88.5,96.0,87.6,,Shuo 4,,,DUMMY
+A0786,S0630,G1137,nilai_akhir_kelas,Shuo 4,T01,2026-11-09,87.0,72.0,83.5,72.5,70.0,79.0,77.9,,Shuo 5,,,DUMMY
+A0787,S0805,G1139,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,64.0,67.0,56.5,83.5,62.0,63.0,66.7,,Shuo 2,,,DUMMY
+A0788,S0806,G1140,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,67.0,57.5,48.0,65.5,70.5,63.5,61.0,,Shuo 3,,,DUMMY
+A0789,S0809,G1143,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,85.0,70.0,75.0,70.0,78.0,70.5,74.8,,Shuo 4,,,DUMMY
+A0790,S0811,G1145,nilai_akhir_kelas,Shuo 1,T01,2026-11-09,63.5,58.5,80.5,59.5,62.5,58.5,64.5,,Shuo 2,,,DUMMY
+A0791,S0812,G1146,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,58.5,47.5,64.5,61.5,46.5,61.0,57.2,,Shuo 2,,,DUMMY
+A0792,S0814,G1148,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,70.0,78.0,74.0,79.5,85.0,68.5,75.6,,Shuo 3,,,DUMMY
+A0793,S0815,G1149,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,65.0,62.0,64.5,62.0,69.0,60.5,63.6,,Shuo 2,,,DUMMY
+A0794,S0818,G1152,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,47.5,49.5,41.5,40.5,49.5,45.0,45.2,,Shuo 2,,,DUMMY
+A0795,S0544,G1156,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,97.0,100.0,95.0,96.0,90.5,89.5,95.6,,Shuo 3,,,DUMMY
+A0796,S0551,G1157,nilai_akhir_kelas,Shuo 3,T01,2026-11-09,65.5,68.5,78.5,70.5,69.0,74.0,70.9,,Shuo 4,,,DUMMY
+A0797,S0660,G1158,nilai_akhir_kelas,Shuo 3,T05,2026-11-09,72.5,81.0,73.0,89.0,83.5,84.0,79.8,,Shuo 3,,,DUMMY
+A0798,S0553,G1159,nilai_akhir_kelas,Shuo 4,T05,2026-11-09,87.5,96.5,95.0,95.0,94.0,100.0,94.2,,Shuo 5,,,DUMMY
+A0799,S0587,G1160,nilai_akhir_kelas,Shuo 3,T02,2026-11-09,90.0,75.0,85.5,88.5,90.0,97.0,86.5,,Shuo 4,,,DUMMY
+A0800,S0601,G1161,nilai_akhir_kelas,Shuo 3,T04,2026-11-09,76.5,66.5,68.5,83.0,83.0,72.5,74.4,,Shuo 4,,,DUMMY
+A0801,S0819,G1164,nilai_akhir_kelas,Shuo 2,T05,2026-11-09,49.0,46.5,52.0,58.5,60.0,67.5,54.0,,Shuo 2,,,DUMMY
+A0802,S0820,G1165,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,67.5,60.5,64.0,60.0,70.5,70.5,64.5,,Shuo 3,,,DUMMY
+A0803,S0821,G1166,nilai_akhir_kelas,Shuo 2,T01,2026-11-09,45.5,53.0,48.5,52.5,43.5,60.0,50.3,,Shuo 2,,,DUMMY
+A0804,S0822,G1167,nilai_akhir_kelas,Shuo 1,T02,2026-11-09,56.5,66.0,63.5,59.0,58.0,62.0,61.0,,Shuo 2,,,DUMMY
+A0805,S0824,G1169,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,67.5,70.0,73.0,67.0,73.5,76.0,70.4,,Shuo 3,,,DUMMY
+A0806,S0827,G1172,nilai_akhir_kelas,Shuo 2,T02,2026-11-09,63.5,61.5,51.5,69.0,71.0,59.5,62.2,,Shuo 3,,,DUMMY
+A0807,S0830,G1175,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,65.0,46.5,61.5,65.0,65.5,51.0,59.3,,Shuo 2,,,DUMMY
+A0808,S0833,G1178,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,69.0,70.5,65.0,72.5,57.0,68.0,67.9,,Shuo 3,,,DUMMY
+A0809,S0835,G1180,nilai_akhir_kelas,Shuo 1,T05,2026-11-09,75.5,66.0,75.5,66.0,89.0,75.0,73.0,,Shuo 2,,,DUMMY
+A0810,S0836,G1181,nilai_akhir_kelas,Shuo 4,T02,2026-11-09,100.0,90.0,92.0,94.0,96.5,98.5,94.7,,Shuo 5,,,DUMMY
+A0811,S0839,G1184,nilai_akhir_kelas,Shuo 2,T04,2026-11-09,71.0,65.5,76.5,69.5,68.0,57.0,69.0,,Shuo 3,,,DUMMY
+A0812,S0840,G1185,nilai_akhir_kelas,Shuo 1,T04,2026-11-09,73.5,62.0,76.0,69.0,76.5,76.0,71.4,,Shuo 2,,,DUMMY
+A0813,S0946,G1349,pretest_wawancara,Shuo 3,T05,2026-11-09,77.0,62.0,52.5,72.5,57.0,78.5,66.4,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0814,S0956,G1364,pretest_wawancara,Shuo 4,T05,2026-11-09,59.5,85.0,80.5,70.5,80.0,82.5,75.4,,Shuo 4,,,DUMMY
+A0815,S0988,G1421,pretest_wawancara,Shuo 3,T05,2026-11-10,70.5,58.5,59.0,59.5,61.5,66.5,62.3,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY
+A0816,S0935,G1338,pretest_wawancara,Shuo 4,T04,2026-11-11,93.5,81.0,97.0,100.0,100.0,100.0,94.3,,Shuo 4,,,DUMMY
+A0817,S0942,G1345,pretest_wawancara,Shuo 4,T01,2026-11-11,99.5,93.0,93.5,100.0,88.0,87.5,94.8,,Shuo 4,,,DUMMY
+A0818,S0951,G1359,pretest_wawancara,Shuo 4,T01,2026-11-12,67.0,82.0,80.5,71.5,61.5,65.0,72.9,,Shuo 4,,,DUMMY
+A0819,S0975,G1397,pretest_wawancara,Shuo 3,T04,2026-11-12,66.5,83.0,85.0,77.5,62.0,76.5,76.3,,Shuo 3,,,DUMMY
+A0820,S0976,G1398,pretest_wawancara,Shuo 3,T05,2026-11-12,77.0,64.5,68.0,73.0,85.5,63.0,71.4,,Shuo 3,,,DUMMY
+A0821,S0984,G1406,pretest_wawancara,Shuo 3,T01,2026-11-13,86.0,91.5,90.0,86.5,88.5,95.5,89.2,,Shuo 3,,,DUMMY
+A0822,S1038,G1471,pretest_wawancara,Shuo 3,T04,2026-11-18,51.5,47.0,45.0,41.5,57.5,52.5,48.0,,Shuo 2,Diturunkan: belum cukup lancar,,DUMMY

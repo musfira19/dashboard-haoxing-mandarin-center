@@ -1,0 +1,50 @@
+refund_id,registration_id,student_id,tanggal_permintaan,alasan,sudah_ikut_kelas,dapat_dipertimbangkan,catatan,label_data
+R001,G0079,S0079,2026-06-11,Pindah kota,False,True,Dipertimbangkan pemilik,DUMMY
+R002,G0136,S0136,2026-06-19,Berubah pikiran,False,True,,DUMMY
+R003,G0006,S0006,2026-06-26,Kendala biaya,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R004,G0165,S0164,2026-06-30,Merasa level tidak sesuai,False,True,,DUMMY
+R005,G0203,S0124,2026-07-02,Jadwal tidak cocok,False,True,,DUMMY
+R006,G0213,S0199,2026-07-03,Kendala biaya,False,True,Dipertimbangkan pemilik,DUMMY
+R007,G0247,S0224,2026-07-12,Merasa level tidak sesuai,False,True,,DUMMY
+R008,G0312,S0271,2026-07-13,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R009,G0189,S0139,2026-07-14,Berubah pikiran,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R010,G0296,S0257,2026-07-14,Merasa level tidak sesuai,False,True,,DUMMY
+R011,G0182,S0178,2026-07-15,Jadwal tidak cocok,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R012,G0360,S0303,2026-07-16,Jadwal tidak cocok,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R013,G0310,S0269,2026-07-19,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R014,G0186,S0093,2026-07-25,Jadwal tidak cocok,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R015,G0538,S0256,2026-08-10,Jadwal tidak cocok,False,True,Dipertimbangkan pemilik,DUMMY
+R016,G0451,S0367,2026-08-11,Merasa level tidak sesuai,False,True,Dipertimbangkan pemilik,DUMMY
+R017,G0557,S0450,2026-08-11,Pindah kota,False,True,,DUMMY
+R018,G0461,S0375,2026-08-12,Merasa level tidak sesuai,False,True,,DUMMY
+R019,G0501,S0274,2026-08-13,Pindah kota,False,True,,DUMMY
+R020,G0477,S0391,2026-08-14,Kendala biaya,False,True,,DUMMY
+R021,G0610,S0483,2026-08-14,Berubah pikiran,False,True,,DUMMY
+R022,G0456,S0372,2026-08-16,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R023,G0587,S0467,2026-08-17,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R024,G0429,S0280,2026-08-19,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R025,G0422,S0345,2026-08-20,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R026,G0652,S0514,2026-08-20,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R027,G0669,S0526,2026-08-28,Jadwal tidak cocok,False,True,Dipertimbangkan pemilik,DUMMY
+R028,G0686,S0162,2026-08-30,Merasa level tidak sesuai,False,True,Dipertimbangkan pemilik,DUMMY
+R029,G0685,S0313,2026-09-05,Jadwal tidak cocok,False,True,Dipertimbangkan pemilik,DUMMY
+R030,G0784,S0591,2026-09-11,Kendala biaya,False,True,Dipertimbangkan pemilik,DUMMY
+R031,G0814,S0018,2026-09-13,Pindah kota,False,True,,DUMMY
+R032,G0863,S0647,2026-09-16,Merasa level tidak sesuai,False,True,Dipertimbangkan pemilik,DUMMY
+R033,G0757,S0580,2026-09-21,Kendala biaya,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R034,G0929,S0690,2026-09-23,Jadwal tidak cocok,False,True,Dipertimbangkan pemilik,DUMMY
+R035,G0960,S0703,2026-09-29,Merasa level tidak sesuai,False,True,Dipertimbangkan pemilik,DUMMY
+R036,G0966,S0708,2026-10-09,Pindah kota,False,True,,DUMMY
+R037,G1020,S0740,2026-10-11,Jadwal tidak cocok,False,True,Dipertimbangkan pemilik,DUMMY
+R038,G1135,S0666,2026-10-14,Jadwal tidak cocok,False,True,Dipertimbangkan pemilik,DUMMY
+R039,G0991,S0332,2026-10-18,Pindah kota,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R040,G1031,S0571,2026-10-21,Merasa level tidak sesuai,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R041,G1073,S0547,2026-10-21,Kendala biaya,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R042,G1183,S0838,2026-10-24,Berubah pikiran,True,False,Sudah ikut kelas: tidak dapat refund,DUMMY
+R043,G1264,S0891,2026-11-10,Pindah kota,False,True,,DUMMY
+R044,G1281,S0756,2026-11-10,Jadwal tidak cocok,False,True,,DUMMY
+R045,G1265,S0892,2026-11-11,Jadwal tidak cocok,False,True,,DUMMY
+R046,G1411,S0543,2026-11-12,Merasa level tidak sesuai,False,True,,DUMMY
+R047,G1230,S0870,2026-11-15,Merasa level tidak sesuai,False,True,Dipertimbangkan pemilik,DUMMY
+R048,G1385,S0691,2026-11-15,Merasa level tidak sesuai,False,True,Dipertimbangkan pemilik,DUMMY
+R049,G1458,S1025,2026-11-18,Jadwal tidak cocok,False,True,Dipertimbangkan pemilik,DUMMY

@@ -1,0 +1,24 @@
+program_id,nama_program,jenis,level_kode,mode_tersedia,harga_idr,kuota,jumlah_pertemuan,butuh_pretest,syarat_sertifikat_hsk,komponen_paket,is_aktif,label_data
+P01,HSK 1,hsk,HSK 1,"online,offline",750000,15,20,False,,,True,DUMMY
+P02,HSK 2,hsk,HSK 2,"online,offline",850000,15,20,False,HSK 1,,True,DUMMY
+P03,HSK 3,hsk,HSK 3,"online,offline",950000,15,20,False,HSK 2,,True,DUMMY
+P04,HSK 4A,hsk,HSK 4A,"online,offline",1150000,15,20,False,HSK 3,,True,DUMMY
+P05,HSK 4B,hsk,HSK 4B,"online,offline",1150000,15,20,False,HSK 3,,True,DUMMY
+P06,Grammar 1,grammar,Grammar 1,"online,offline",400000,15,20,False,,,True,DUMMY
+P07,Grammar 2,grammar,Grammar 2,"online,offline",400000,15,20,False,,,True,DUMMY
+P08,Grammar 3,grammar,Grammar 3,"online,offline",400000,15,20,False,,,True,DUMMY
+P09,Grammar 4A,grammar,Grammar 4A,"online,offline",450000,15,20,False,,,True,DUMMY
+P10,Grammar 4B,grammar,Grammar 4B,"online,offline",450000,15,20,False,,,True,DUMMY
+P11,Shuo 1,shuo,Shuo 1,"online,offline",300000,15,20,False,,,True,DUMMY
+P12,Shuo 2,shuo,Shuo 2,"online,offline",350000,15,20,False,,,True,DUMMY
+P13,Shuo 3,shuo,Shuo 3,"online,offline",400000,15,20,True,,,True,DUMMY
+P14,Shuo 4,shuo,Shuo 4,"online,offline",500000,15,20,True,,,True,DUMMY
+P15,Shuo 5,shuo,Shuo 5,"online,offline",500000,15,20,True,,,True,DUMMY
+P16,Hanzi Basic,basic,Basic,"online,offline",300000,15,20,False,,,True,DUMMY
+P17,Grammar Basic,basic,Basic,"online,offline",300000,15,20,False,,,True,DUMMY
+P18,Shuo Basic,basic,Basic,"online,offline",300000,15,20,False,,,True,DUMMY
+P19,Paket Basic,paket,Paket Basic,offline,800000,15,20,False,,Hanzi Basic|Grammar Basic|Shuo Basic,True,DUMMY
+P20,Paket HSK 1,paket,Paket HSK 1,offline,1250000,15,20,False,,HSK 1|Grammar 1|Shuo 1,True,DUMMY
+P21,Paket HSK 2,paket,Paket HSK 2,offline,1500000,15,20,False,HSK 1,HSK 2|Grammar 2|Shuo 2,True,DUMMY
+P22,Paket HSK 3,paket,Paket HSK 3,offline,1700000,15,20,True,HSK 2,HSK 3|Grammar 3|Shuo 3,True,DUMMY
+P23,Paket HSK 4,paket,Paket HSK 4,offline,2000000,15,20,True,HSK 3,HSK 4A|Grammar 4A|Shuo 4,True,DUMMY
