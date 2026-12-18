@@ -401,6 +401,10 @@ def folder_items():
 if LOGO_URI:
     st.sidebar.markdown(f'<div class="{LOGO_CLASS}"><img src="{LOGO_URI}" alt="logo"></div>',
                         unsafe_allow_html=True)
+# False = dashboard kosong sampai pengguna mengunggah data.
+# True  = otomatis memuat file data yang ada di repositori (mode demo).
+GUNAKAN_DATA_BAWAAN = False
+
 st.sidebar.title("Navigasi Dashboard")
 menu = st.sidebar.radio(
     "Pilih Halaman",
@@ -419,7 +423,10 @@ with st.sidebar.expander("Format file yang diterima"):
         "- **ZIP** berisi CSV (mentah atau bersih)\n"
         "- **Excel (.xlsx)** dengan satu sheet per tabel; nama sheet = nama tabel "
         "(mis. `registrations`, `assessments`, `ledger`)\n"
-        "- **CSV** satu per tabel\n\n"
+        "- **CSV** satu per tabel; nama file boleh bebas selama memuat nama tabelnya "
+        "(mis. `laporan-ledger-all.csv` dikenali sebagai `ledger`)\n"
+        "- Nama kolom berbahasa Inggris dari web sistem (mis. `tx_date`, `amount_idr`) "
+        "otomatis diseragamkan\n\n"
         "Data mentah otomatis dibersihkan. Tabel yang dipakai: `registrations`, "
         "`status_history`, `refunds`, `assessments`, `registration_payment_summary`, "
         "`ledger` (keuangan), `payments`, `reviews`. "
@@ -429,9 +436,12 @@ with st.sidebar.expander("Format file yang diterima"):
 if uploads:
     items = tuple((u.name, u.getvalue()) for u in uploads)
     sumber = f"Unggahan ({len(uploads)} file)"
-else:
+elif GUNAKAN_DATA_BAWAAN:
     items = tuple(folder_items())
     sumber = "Folder data" if items else "Belum ada data"
+else:
+    items = ()
+    sumber = "Belum ada data"
 st.sidebar.caption(f"Sumber aktif: **{sumber}**")
 
 tables, report, clean_zip = {}, pd.DataFrame(), b""
@@ -471,8 +481,11 @@ st.markdown(
 )
 
 if not tables:
-    st.info("Belum ada data yang dikenali. Unggah file lewat sidebar, atau letakkan file di folder:")
-    st.code(DATA_DIR)
+    st.info("Belum ada data. Unggah data lewat panel **Perbarui Data** di sidebar "
+            "(ZIP, Excel, atau CSV) untuk menampilkan analisis.")
+    if GUNAKAN_DATA_BAWAAN:
+        st.caption("Folder data yang dicari:")
+        st.code(DATA_DIR)
     if not report.empty:
         st.dataframe(report, hide_index=True)
     st.stop()
@@ -498,6 +511,10 @@ monthly_all = build_monthly(ledger)
 tot_masuk = float(monthly_all["Pemasukan"].sum()) if len(monthly_all) else 0.0
 tot_keluar = float(monthly_all["Pengeluaran"].sum()) if len(monthly_all) else 0.0
 tot_laba = tot_masuk - tot_keluar
+
+for _r in report.itertuples():
+    if "tidak dikenali dashboard" in str(_r.Catatan):
+        note(f"File/tabel `{_r.Tabel}` tidak dikenali sebagai tabel dashboard, jadi diabaikan.")
 
 if NOTES:
     with st.expander(f"ℹ️ Catatan data ({len(NOTES)})"):
