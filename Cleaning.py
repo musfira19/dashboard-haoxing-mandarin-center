@@ -27,6 +27,8 @@ import pandas as pd
 #         (beserta riwayat/penilaian/pembayarannya). Ini yang menghasilkan 1.467 registrasi
 #         seperti di notebook. Ubah ke False untuk menyimpan semuanya.
 DROP_REG_TANPA_RINGKASAN = True
+# ...tetapi hanya bila ringkasan pembayaran mencakup minimal sekian bagian dari registrasi
+MIN_CAKUPAN_RINGKASAN = 0.9
 
 RUBRIK = [
     "skor_pelafalan", "skor_kelancaran", "skor_tata_bahasa",
@@ -147,6 +149,37 @@ SYNONYMS = {
     "label_sentimen": {"pos": "positif", "positive": "positif", "neg": "negatif",
                        "negative": "negatif", "neu": "netral", "neutral": "netral"},
 }
+
+# Nama kolom lain (mis. hasil unduhan dari web sistem) -> nama kolom yang dipakai dashboard.
+# Hanya dipakai bila kolom baku belum ada.
+COLUMN_ALIASES = {
+    "ledger": {
+        "tx_date": "tanggal", "date": "tanggal", "tanggal_transaksi": "tanggal",
+        "tx_type": "tipe", "type": "tipe", "jenis_transaksi": "tipe",
+        "category": "kategori", "description": "deskripsi", "keterangan": "deskripsi",
+        "amount_idr": "nominal_idr", "amount": "nominal_idr", "nominal": "nominal_idr",
+        "jumlah": "nominal_idr", "transaction_id": "tx_id",
+    },
+    "payments": {
+        "payment_date": "tanggal_bayar", "paid_at": "tanggal_bayar", "date": "tanggal_bayar",
+        "amount_idr": "jumlah_idr", "amount": "jumlah_idr",
+        "method": "metode", "payment_method": "metode",
+        "type": "jenis", "payment_type": "jenis",
+    },
+}
+# Kata di nama file/sheet -> tabel (mis. "laporan-ledger-all.csv" -> ledger)
+TABLE_ALIASES = {
+    "jurnal": "ledger", "keuangan": "ledger", "kas": "ledger",
+    "pembayaran": "payments", "payment": "payments",
+    "student": "students", "siswa": "students",
+    "registration": "registrations", "registrasi": "registrations", "pendaftaran": "registrations",
+    "review": "reviews", "ulasan": "reviews",
+    "assessment": "assessments", "penilaian": "assessments",
+    "refund": "refunds", "class": "classes", "kelas": "classes",
+    "teacher": "teachers", "pengajar": "teachers", "program": "programs",
+    "period": "periods", "periode": "periods", "enrollment": "enrollments", "user": "users",
+}
+KNOWN_TABLES = sorted(PRIMARY_KEYS)
 
 # Kolom minimal yang dipakai dashboard
 REQUIRED_COLS = {
@@ -396,11 +429,37 @@ def is_raw(path):
     return "/raw/" in p or stem.endswith("_raw")
 
 
-def table_name(label):
+def table_name_ex(label):
+    """Nama tabel dari nama file/sheet. Mengembalikan (nama, apakah_dikenali_dari_alias)."""
     s = os.path.splitext(os.path.basename(label))[0].lower().strip()
     s = re.sub(r"\s*\(\d+\)$", "", s)
-    s = re.sub(r"_raw$", "", s)
-    return s.replace(" ", "_")
+    n = re.sub(r"[^a-z0-9]+", "_", s).strip("_")
+    n = re.sub(r"_raw$", "", n)
+    if n in KNOWN_TABLES:
+        return n, False
+    hits = [k for k in KNOWN_TABLES if re.search(rf"(^|_){re.escape(k)}(_|$)", n)]
+    if hits:                                   # mis. laporan_ledger_all -> ledger
+        return max(hits, key=len), True
+    for t in n.split("_"):
+        if t in TABLE_ALIASES:
+            return TABLE_ALIASES[t], True
+    return n, False
+
+
+def table_name(label):
+    return table_name_ex(label)[0]
+
+
+def rename_columns(name, df):
+    """Rapikan nama kolom (huruf kecil, snake_case) dan terapkan alias kolom."""
+    mapping = {}
+    norm = {c: re.sub(r"[\s\-]+", "_", str(c).strip().lower()) for c in df.columns}
+    df = df.rename(columns=norm)
+    for src, dst in COLUMN_ALIASES.get(name, {}).items():
+        if src in df.columns and dst not in df.columns:
+            df = df.rename(columns={src: dst})
+            mapping[src] = dst
+    return df, mapping
 
 
 def _read_csv(content, raw):
@@ -436,18 +495,21 @@ def read_bundle(items):
                 df = _read_csv(content, raw)
             except Exception as e:
                 raise ValueError(f"Gagal membaca {base}: {e}")
-            entries.append({"name": table_name(base), "raw": raw, "df": df, "source": base})
+            nm, via = table_name_ex(base)
+            entries.append({"name": nm, "raw": raw, "df": df, "source": base, "via_alias": via})
         elif ext in (".xlsx", ".xls"):
             try:
                 sheets = pd.read_excel(io.BytesIO(content), sheet_name=None)
             except ImportError:
-                raise ValueError("Membaca Excel membutuhkan paket `openpyxl` (pip install openpyxl).")
+                raise ValueError("Membaca file Excel membutuhkan paket `openpyxl`. Tambahkan baris `openpyxl` ke "
+                                 "requirements.txt di repositori (lalu reboot aplikasi), atau unggah data dalam bentuk ZIP/CSV.")
             except Exception as e:
                 raise ValueError(f"Gagal membaca {base}: {e}")
             for sheet, df in sheets.items():
                 raw = is_raw(path) or sheet.lower().endswith("_raw")
-                entries.append({"name": table_name(sheet), "raw": raw, "df": df,
-                                "source": f"{base} [{sheet}]"})
+                nm, via = table_name_ex(sheet)
+                entries.append({"name": nm, "raw": raw, "df": df,
+                                "source": f"{base} [{sheet}]", "via_alias": via})
     return entries
 
 
@@ -460,8 +522,15 @@ def assemble_and_clean(entries):
 
     tables, notes, awal, jenis, sumber = {}, {}, {}, {}, {}
     for name, e in sorted(chosen.items()):
-        df = e["df"]
+        df, ren = rename_columns(name, e["df"])
         awal[name], sumber[name] = len(df), e["source"]
+        pre = []
+        if e.get("via_alias"):
+            pre.append(f"dikenali sebagai tabel `{name}` dari nama file")
+        if ren:
+            pre.append("kolom diseragamkan: " + ", ".join(f"{a}→{b}" for a, b in ren.items()))
+        if name not in KNOWN_TABLES:
+            pre.append("nama tabel tidak dikenali dashboard (tidak dipakai)")
         if name == "assessments" and (e["raw"] or "flag_data" not in df.columns):
             df, info = clean_assessments(df)
             notes[name] = [
@@ -472,16 +541,20 @@ def assemble_and_clean(entries):
         else:
             df, info = clean_generic(name, df)
             notes[name] = info["notes"]
+        notes[name] = pre + notes[name]
         tables[name] = df
         jenis[name] = e["raw"] or bool(notes[name])
 
     # Konsistensi antar tabel
     if (DROP_REG_TANPA_RINGKASAN and "registrations" in tables
             and "registration_payment_summary" in tables):
+        reg_ids = set(tables["registrations"]["registration_id"].astype(str))
         valid = set(tables["registration_payment_summary"]["registration_id"].astype(str))
-        reg = tables["registrations"]
-        buang = set(reg.loc[~reg["registration_id"].astype(str).isin(valid), "registration_id"].astype(str))
-        if buang:
+        buang = reg_ids - valid
+        cakupan = (len(reg_ids) - len(buang)) / len(reg_ids) if reg_ids else 1.0
+        # Hanya dikeluarkan bila ringkasan mencakup hampir semua registrasi (selisih kecil).
+        # Jika ringkasan kosong/sedikit (mis. data baru), semua registrasi tetap dipakai.
+        if buang and cakupan >= MIN_CAKUPAN_RINGKASAN:
             for name, df in tables.items():
                 if "registration_id" in df.columns and name != "registration_payment_summary":
                     ada = df["registration_id"].astype(str).isin(buang)
@@ -490,6 +563,11 @@ def assemble_and_clean(entries):
                         notes[name].append(
                             f"{int(ada.sum())} baris dikeluarkan: registrasi tanpa ringkasan pembayaran")
                         jenis[name] = True
+        elif buang:
+            notes["registrations"].append(
+                f"ringkasan pembayaran baru mencakup {cakupan * 100:.0f}% registrasi, "
+                "jadi tidak ada registrasi yang dikeluarkan")
+            jenis["registrations"] = True
 
     rows = [{
         "Tabel": name, "Sumber": sumber[name],
@@ -512,9 +590,18 @@ def validate(tables):
     return problems
 
 
+# Kolom data pribadi: tidak ikut diekspor lewat tombol "Unduh data bersih"
+PII_COLUMNS = {
+    "students": ["nama", "kontak"],
+    "teachers": ["nama"],
+    "users": ["nama", "email"],
+}
+
+
 def export_clean_zip(tables):
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         for name, df in tables.items():
+            df = df.drop(columns=[c for c in PII_COLUMNS.get(name, []) if c in df.columns])
             z.writestr(f"clean/{name}.csv", df.to_csv(index=False))
     return buf.getvalue()
